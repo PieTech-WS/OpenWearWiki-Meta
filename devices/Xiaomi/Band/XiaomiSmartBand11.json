@@ -106,6 +106,28 @@
         "connectivity": "Bluetooth 5.4",
         "atm": "5ATM"
       }
+    },
+    {
+      "sku_name": "原神定制版",
+      "model": "M2617B1",
+      "images": [
+        "./resource/q66-ys.png"
+      ],
+      "imagesText": "./resource/q66-ys.png",
+      "setAsNormalSKU": false,
+      "specs": {
+        "os": {
+          "ref": "xiaomi/xiaomihyperos_vela",
+          "display": ["Xiaomi HyperOS", "(Vela 5.0)"]
+        },
+        "codename": "miwear.watch.q66ys",
+        "platform": "bestechnic/bes2700imp",
+        "storage": ["32MB RAM", "512MB ROM"],
+        "display": ["212*520 PX", "1.72\" AMOLED"],
+        "battery": "233mAh",
+        "connectivity": "Bluetooth 5.4",
+        "atm": "5ATM"
+      }
     }
   ]
 }
