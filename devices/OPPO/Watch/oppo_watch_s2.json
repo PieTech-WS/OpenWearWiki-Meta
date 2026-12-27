@@ -1,0 +1,128 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "model": "OWW265",
+  "name": {
+    "zh_CN": "OPPO Watch S2",
+    "en_US": "OPPO Watch S2"
+  },
+  "notice": {
+    "title": "超薄运动健康手表",
+    "text": "Watch S2 8.9mm/34.4g 1.46英寸圆屏 ECG心电 首发超燃脂模式"
+  },
+  "releaseDate": "2026-09",
+  "sku": [
+    {
+      "sku_name": "跃动橙",
+      "model": "OWW265",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260915/8b9d1fe235c2faf26073aa41e08c03ee339469850.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "os": {
+          "ref": "oppo/coloros_watch",
+          "display": [
+            "ColorOS Watch 17"
+          ]
+        },
+        "display": {
+          "specPreview": [
+            "1.46\" AMOLED",
+            "464×464",
+            "峰值3000尼特"
+          ],
+          "detail": "1.46英寸圆形AMOLED屏幕 464×464 60Hz 常规最高亮度600尼特 阳光屏亮度1500尼特 峰值3000尼特 1.49mm极窄边框 蓝宝石玻璃表镜"
+        },
+        "battery": {
+          "specPreview": [
+            "最长10天",
+            "约90分钟充满"
+          ],
+          "detail": "339mAh（典型值）/330mAh（额定值） 最长续航10天 常亮显示约4天 约90分钟充满 充电10分钟够用24小时"
+        },
+        "waterproof": {
+          "specPreview": [
+            "5ATM",
+            "IP69/IP69K"
+          ],
+          "detail": "5ATM防水 IP69/IP69K防尘防水"
+        },
+        "connectivity": {
+          "specPreview": [
+            "蓝牙5.2",
+            "双频北斗",
+            "NFC"
+          ],
+          "detail": "蓝牙5.2 双频L1+L5定位（北斗/GPS/Galileo/GLONASS/QZSS） NFC 不支持eSIM与WLAN 支持同时接入两部手机"
+        },
+        "health": {
+          "specPreview": [
+            "ECG心电",
+            "心率",
+            "血氧",
+            "腕温"
+          ],
+          "detail": "ECG心电电极 8通道光学心率传感器 16通道光学脉搏血氧传感器 超灵敏温度传感器 运动心率准确性98.8%"
+        },
+        "sensors": {
+          "specPreview": [
+            "ECG",
+            "8通道心率",
+            "16通道血氧",
+            "腕温"
+          ],
+          "detail": "ECG心电电极 8通道光学心率传感器 16通道光学脉搏血氧传感器 超灵敏温度传感器"
+        },
+        "sports": {
+          "specPreview": [
+            "100+运动模式",
+            "FatMax超燃脂模式"
+          ],
+          "detail": "100+运动模式 14种专业运动模式 支持运动前提醒 首发OPPO FatMax超燃脂模式"
+        },
+        "body": {
+          "specPreview": [
+            "8.9mm",
+            "34.4g",
+            "蓝宝石玻璃"
+          ],
+          "detail": "45.00×45.00×8.90mm 重34.4g 蓝宝石玻璃表镜 塑胶底壳结合玻璃凸台 竹节运动舒适表带"
+        },
+        "healthFeatures": {
+          "detail": "首发OPPO FatMax超燃脂模式 基于个人运动能力与静息心率建立专属燃脂模型"
+        },
+        "performance": {
+          "specPreview": [
+            "恒玄 BES2800BP",
+            "4GB存储"
+          ],
+          "detail": "恒玄BES2800BP微型主控芯片 4GB eMMC存储"
+        },
+        "deviceSource": [],
+        "screenShape": "圆形",
+        "screenResolution": {
+          "width": 464,
+          "height": 464
+        },
+        "physicalButtons": null
+      }
+    },
+    {
+      "sku_name": "山影灰",
+      "model": "OWW265",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260913/43d61a2d0b8286be34c609ad1493c3d7-421088544.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    },
+    {
+      "sku_name": "薄雾粉",
+      "model": "OWW265",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260913/426a82d2d77024348b1efcfb8d07480e241096494.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    }
+  ]
+}

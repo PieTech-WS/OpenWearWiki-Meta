@@ -8,7 +8,7 @@
   "sku": [
     {
       "sku_name": "Buds 6 活力版",
-      "model": "M2403E1",
+      "model": "M2344E1",
       "images": [
         "resource/redmi_buds6_active黑色.png",
         "resource/redmi_buds6_active白色.png",
@@ -18,17 +18,24 @@
       "specs": {
         "codename": "redmi.buds.6.active",
         "type": "半入耳式",
-        "driver": "14.2mm 大动圈",
+        "driver": "14.2mm 动圈单元",
         "bluetooth": "Bluetooth 5.4",
         "anc": "不支持",
-        "battery": "单耳 6h / 综合续航 30h",
-        "codec": "SBC / AAC",
-        "ip_rating": "IP54"
+        "battery": "单耳 6h / 综合 30h",
+        "codec": "SBC",
+        "ip_rating": "IPX4",
+        "weight": "单耳约 4g / 整机约 36g",
+        "mic": "双麦通话抗风噪，最高 4m/s",
+        "charging": "Type-C；约 120 分钟充满；充 10 分钟听 1 小时",
+        "battery_capacity": "耳机 37mAh / 充电盒 475mAh",
+        "dual_device": "不支持",
+        "charging_case": "不支持无线充电",
+        "extra": "手机端空间音频；5 种调音模式；一键唤醒语音助手；网易云音硬件认证；触控；无佩戴检测"
       }
     },
     {
       "sku_name": "Buds 6S",
-      "model": "M2404E1",
+      "model": "M2403E1",
       "images": [
         "resource/redmi_buds6s子夜黑.png",
         "resource/redmi_buds6s晴雪白.png",
@@ -37,58 +44,79 @@
       "setAsNormalSKU": false,
       "specs": {
         "codename": "redmi.buds.6s",
-        "type": "入耳式",
-        "driver": "14.2mm 动圈",
-        "bluetooth": "Bluetooth 5.4",
-        "anc": "支持 主动降噪",
-        "battery": "综合续航 30h",
+        "type": "半入耳式",
+        "driver": "14.2mm 动圈单元（0.45mm 振幅）",
+        "bluetooth": "Bluetooth 5.3",
+        "anc": "支持，自适应主动降噪（两档）",
+        "battery": "单耳 7h / 综合 33h",
         "codec": "SBC / AAC",
-        "ip_rating": "IP54"
+        "ip_rating": "IP54",
+        "weight": "单耳约 3.9g / 整机约 38g",
+        "mic": "双麦 AI 通话抗风噪，最高 9m/s",
+        "charging": "Type-C；约 120 分钟充满；充 10 分钟听 2 小时",
+        "dual_device": "支持",
+        "charging_case": "小方盒，不支持无线充电",
+        "extra": "手机端空间音频；Sound ID 定制音效；自适应听感优化；自适应降噪；网易云音认证；音频流转；佩戴检测；触控"
       }
     },
     {
       "sku_name": "Buds 6 青春版",
-      "model": "M2405E1",
+      "model": "M2349E1",
       "images": [
         "resource/redmi_buds6_youth晴雪白.png",
         "resource/redmi_buds6_youth子夜黑.png",
-        "resource/redmi_buds6_youth云雾蓝.png"
+        "resource/redmi_buds6_youth雨雾蓝.png"
       ],
       "setAsNormalSKU": false,
       "specs": {
-        "codename": "redmi.buds.6.youth",
+        "codename": "redmi.buds.6.lite",
         "type": "入耳式",
-        "driver": "12.4mm 镀钛动圈",
-        "bluetooth": "Bluetooth 5.4",
-        "anc": "支持 主动降噪",
-        "battery": "综合续航 30h",
+        "driver": "12.4mm 镀钛动圈单元",
+        "bluetooth": "Bluetooth 5.3",
+        "anc": "支持，42dB 深度主动降噪",
+        "battery": "单耳 7h / 综合 36h",
         "codec": "SBC / AAC",
-        "ip_rating": "IP54"
+        "ip_rating": "IP54",
+        "weight": "单耳约 4.2g / 整机约 47g（充电盒约 38.5g）",
+        "frequency_response": "20Hz-20kHz",
+        "mic": "双麦 AI 通话抗风噪，最高 6m/s",
+        "charging": "Type-C；约 120 分钟充满；充 10 分钟听 2 小时",
+        "battery_capacity": "耳机 45mAh / 充电盒 480mAh",
+        "dual_device": "不支持",
+        "charging_case": "充电盒约 120 分钟充满；不支持无线充电",
+        "extra": "4 种风格 EQ + 自定义 EQ；42dB 深度降噪；触控；无空间音频；无佩戴检测"
       }
     },
     {
       "sku_name": "Buds 6 标准版",
-      "model": "M2401E1",
+      "model": "M2429E1",
       "images": [
         "resource/redmi_buds6晴雪白.png",
-        "resource/redmi_buds6竹昀青.png",
+        "resource/redmi_buds6竹韵青.png",
         "resource/redmi_buds6子夜黑.png"
       ],
       "setAsNormalSKU": true,
       "specs": {
-        "codename": "redmi.buds.v6",
+        "codename": "redmi.buds.6",
         "type": "入耳式",
-        "driver": "12.4mm 镀钛 + 5.5mm 微压电陶瓷 圈瓷双单元",
+        "driver": "12.4mm 镀钛动圈 + 5.5mm 微压电陶瓷双单元",
         "bluetooth": "Bluetooth 5.4",
-        "anc": "支持 主动降噪 49dB",
-        "battery": "单耳 10h / 综合续航 42h",
-        "codec": "SBC / AAC / LHDC",
-        "ip_rating": "IP54"
+        "anc": "支持，49dB 主动降噪（2000Hz 降噪频宽）",
+        "battery": "单耳 10h / 综合 42h",
+        "codec": "SBC / AAC",
+        "ip_rating": "IP54",
+        "weight": "单耳约 5g / 整机约 43.2g",
+        "mic": "双麦 AI 通话抗风噪，最高 9m/s",
+        "charging": "Type-C；约 120 分钟充满；充 10 分钟听 4 小时",
+        "battery_capacity": "耳机 54mAh / 充电盒 475mAh",
+        "dual_device": "支持",
+        "charging_case": "充电盒电量指示灯条（4 灯）；不支持无线充电",
+        "extra": "独立空间音频；3 档通透；单耳降噪；Sound ID；4 档内置 EQ + 自定义 EQ；音频共享；Google Fast Pair；佩戴检测；触控"
       }
     },
     {
       "sku_name": "Buds 6 Pro",
-      "model": "M2402E1",
+      "model": "M2430E1",
       "images": [
         "resource/redmi_buds6pro玄悟黑.png",
         "resource/redmi_buds6pro冰釉白.png",
@@ -99,31 +127,45 @@
       "specs": {
         "codename": "redmi.buds.6.pro",
         "type": "入耳式",
-        "driver": "6.7mm 压电陶瓷双单元 + 11mm 镀钛动圈 圈瓷同轴三单元",
-        "bluetooth": "Bluetooth 5.4",
-        "anc": "支持 主动降噪 55dB",
-        "battery": "综合续航 38h",
-        "codec": "SBC / AAC / LHDC / Hi-Res",
-        "ip_rating": "IP54"
+        "driver": "圈瓷同轴三单元：11mm 镀钛动圈 + 双 6.7mm 压电陶瓷",
+        "bluetooth": "Bluetooth 5.3",
+        "anc": "支持，55dB / 4kHz；无级动态降噪",
+        "battery": "单耳 9.5h（降噪关）/ 综合 36h",
+        "codec": "SBC / AAC / LHDC / MIHC / LC3",
+        "ip_rating": "IP54",
+        "weight": "单耳约 5.2g / 整机约 46.5g",
+        "mic": "三麦 AI 通话降噪，12m/s 抗风噪",
+        "charging": "Type-C；约 120 分钟充满；充 5 分钟听 2 小时",
+        "battery_capacity": "耳机 54mAh / 充电盒 480mAh",
+        "dual_device": "支持",
+        "charging_case": "不支持无线充电",
+        "extra": "独立空间音频 + 动态头部追踪；Hi-Res Audio Wireless；六轴陀螺仪；佩戴检测；单点触控 + 滑动触控；音频共享；Google Fast Pair"
       }
     },
     {
       "sku_name": "Buds 6 Pro 电竞版",
-      "model": "M2402E1",
+      "model": "M2431E1",
       "images": [
         "resource/redmi_buds6pro_esport电竞版.png"
-    ],
+      ],
       "setAsNormalSKU": false,
       "specs": {
         "codename": "redmi.buds.6.pro.esport",
         "type": "入耳式",
-        "driver": "6.7mm 压电陶瓷双单元 + 11mm 镀钛动圈 圈瓷同轴三单元",
-        "bluetooth": "Bluetooth 5.4",
-        "anc": "支持 主动降噪 55dB",
-        "battery": "综合续航 38h",
-        "codec": "SBC / AAC / LHDC / Hi-Res",
-        "latency": "20ms 超低延迟",
-        "ip_rating": "IP54"
+        "driver": "圈瓷同轴三单元：11mm 镀钛动圈 + 双 6.7mm 压电陶瓷",
+        "bluetooth": "Bluetooth 5.3（另附 USB-C 低延迟闪连器）",
+        "anc": "支持，55dB / 4kHz；无级动态降噪",
+        "battery": "单耳约 9.5h（降噪关）/ 综合约 36h",
+        "codec": "SBC / AAC / LHDC / MIHC / LC3（支持 LHDC Lossless，最高 1600kbps）",
+        "ip_rating": "IP54",
+        "latency": "20ms（配合低延迟闪连器）",
+        "weight": "整机约 57.6g（电竞版，含充电盒/闪连器）",
+        "mic": "三麦 AI 通话降噪 + 无线麦（最远 130m，多声道/双通道录音）",
+        "charging": "Type-C；约 120 分钟充满；充 5 分钟听 2 小时",
+        "battery_capacity": "耳机 54mAh / 充电盒 480mAh",
+        "dual_device": "支持",
+        "charging_case": "盒内可收纳低延迟闪连器；不支持无线充电",
+        "extra": "低延迟闪连器适配手机/平板/电脑 USB-C；20ms 低延迟；LHDC Lossless 1600kbps；无线麦最远 130m；六轴陀螺仪；独立空间音频 + 动态头部追踪；Hi-Res"
       }
     }
   ]

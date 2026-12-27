@@ -1,0 +1,55 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "Xiaomi Buds 5 Pro",
+    "en_US": "Xiaomi Buds 5 Pro"
+  },
+  "sku": [
+    {
+      "sku_name": "Buds 5 Pro 蓝牙版",
+      "model": "M2437E1",
+      "images": [
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-pub/202502261429_9c6e3418562ed4404309aac4038abd2a.png",
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-pub/202502261429_271226fd564ba8843712867568f4b1f3.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "codename": "O71",
+        "type": "入耳式",
+        "driver": "双功放同轴三单元：11mm 双磁低频动圈 + 陶瓷高音单元 + 平面振膜单元",
+        "bluetooth": "Bluetooth 5.4",
+        "anc": "支持 主动降噪 55dB",
+        "battery": "单耳 8h / 综合续航 40h（降噪关）；降噪开最长 25h；充电 10 分钟可听 4h；约 45 分钟充满",
+        "battery_capacity": "耳机 53mAh / 充电盒 570mAh",
+        "charging": "Type-C；充电盒支持 Qi 无线充电（无线充电底座需另购）",
+        "codec": "AAC / SBC / aptX Adaptive / aptX Lossless / LC3",
+        "frequency_response": "15Hz-50kHz",
+        "ip_rating": "IP54（仅耳机）",
+        "weight": "单耳约 5.6g / 含充电盒约 53g",
+        "mic": "3 麦克风 + AI 通话降噪；官方称 100dB 环境高清通话、15m/s 抗风噪",
+        "dual_device": "支持 双设备连接",
+        "latency": "最低 50ms（LE Audio，需适配机型）",
+        "spatial_audio": "支持 空间音频",
+        "wireless_charging": "支持 Qi 无线充电",
+        "extra": "双功放独立驱动、哈曼 AudioEFX 联合调音、Hi-Res 认证、aptX Lossless、耳机独立录音 2.0（录音最长约 4 小时）、AI 语音转写/中英文翻译/智能摘要、通透模式"
+      }
+    },
+    {
+      "sku_name": "Buds 5 Pro Wi-Fi 版",
+      "model": "M2438E1",
+      "images": [
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-pub/202502261429_54464cc4eff887555358a3c0e645cfc4.png"
+      ],
+      "setAsNormalSKU": false,
+      "specs": {
+        "codename": "O71",
+        "battery": "单耳最长 10h（蓝牙模式）/ 综合续航最长 40h（降噪关）；降噪开最长 25h；Wi-Fi 模式单次约 7.5h / 综合约 30h",
+        "battery_capacity": "耳机 64mAh / 充电盒 570mAh",
+        "codec": "AAC / SBC / aptX Adaptive / aptX Lossless / LC3 / aptX Adaptive 4.2M",
+        "connectivity": "蓝牙 5.4 + Wi-Fi（XPAN）",
+        "extra": "支持 Wi-Fi 直连（Wi-Fi 版专属），最高 4.2Mbps 无损传输；双功放独立驱动、哈曼 AudioEFX 联合调音、Hi-Res 认证、aptX Lossless、耳机独立录音 2.0、AI 语音转写/中英文翻译/智能摘要、通透模式"
+      }
+    }
+  ]
+}

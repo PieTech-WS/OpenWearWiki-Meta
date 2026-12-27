@@ -1,0 +1,49 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "OPPO Enco Air5",
+    "en_US": "OPPO Enco Air5"
+  },
+  "sku": [
+    {
+      "sku_name": "星釉白",
+      "model": "ETEP1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260512/7b3cfa61b386b955983a6d97bde979c6877293705.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "入耳式真无线降噪耳机",
+        "driver": "12mm 超大动圈单元",
+        "bluetooth": "Bluetooth 6.1",
+        "anc": "支持 52dB 主动降噪，5000Hz 超宽频",
+        "battery": "AAC 关闭ANC 单耳 13h / 综合 54h；开启ANC 单耳 6.5h / 综合 27h",
+        "battery_capacity": "耳机 62mAh / 充电盒 530mAh",
+        "charging": "USB Type-C；耳机约 55 分钟充满",
+        "codec": "AAC / SBC",
+        "frequency_response": "20Hz-20kHz",
+        "ip_rating": "IP55",
+        "weight": "单耳约 4.3g / 整机约 43.5g（±2g）",
+        "mic": "三麦 AI 通话降噪",
+        "extra": "52dB 5000Hz 超宽频降噪；三麦 AI 通话降噪；OPPO 灵动蓝牙 6.1（最远约400米）；47ms 低延迟；12mm 超大单元；驱动单元灵敏度 122dB@1kHz"
+      }
+    },
+    {
+      "sku_name": "暮云紫",
+      "model": "ETEP1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260512/977bb43443e520bb311872b55b6fc9af1586426487.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    },
+    {
+      "sku_name": "玄岩黑",
+      "model": "ETEP1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260515/7dea3f439c58e3a19e3606bb6251436f1038531945.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    }
+  ]
+}

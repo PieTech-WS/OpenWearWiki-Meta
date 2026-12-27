@@ -122,7 +122,7 @@
         },
         "codename": "miwear.watch.q66ys",
         "platform": "bestechnic/bes2700imp",
-        "storage": ["32MB RAM", "512MB ROM"],
+        "storage": ["32MB RAM", "256MB ROM"],
         "display": ["212*520 PX", "1.72\" AMOLED"],
         "battery": "233mAh",
         "connectivity": "Bluetooth 5.4",

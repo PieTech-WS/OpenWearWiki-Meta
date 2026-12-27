@@ -1,0 +1,90 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "model": "Amazfit Helio Strap Pro",
+  "name": {
+    "zh_CN": "Amazfit Helio Strap Pro",
+    "en_US": "Amazfit Helio Strap Pro"
+  },
+  "notice": {
+    "title": "无屏多传感器训练系统",
+    "text": "Helio Strap Pro 腕部+腰部双传感器 续航约11天/44天"
+  },
+  "sku": [
+    {
+      "sku_name": "标准版",
+      "model": "Helio Strap Pro",
+      "images": [
+        "../Res/HSP_Gallery.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "display": {
+          "specPreview": [
+            "无屏幕"
+          ],
+          "detail": "无屏幕设计；通过 Zepp App 查看并分析训练数据"
+        },
+        "battery": {
+          "specPreview": [
+            "HR约11天",
+            "腰部约44天",
+            "磁吸充电"
+          ],
+          "detail": "Helio Core Motion HR：232mAh，典型使用最长约11天；Helio Core Motion Waist：232mAh，官方产品页典型最长约44天（发布新闻稿写约40天）；均磁吸充电、≤2小时"
+        },
+        "waterproof": {
+          "specPreview": [
+            "5ATM"
+          ],
+          "detail": "5ATM防水"
+        },
+        "connectivity": {
+          "specPreview": [
+            "蓝牙 5.2 BLE"
+          ],
+          "detail": "BLE 5.2；实时心率可通过蓝牙共享给兼容的第三方运动手表、码表、健身设备与训练 App"
+        },
+        "health": {
+          "specPreview": [
+            "心率",
+            "HRV",
+            "睡眠",
+            "恢复",
+            "皮肤温度"
+          ],
+          "detail": "BioTracker 6.0 PPG（5PD+2LED）；连续心率、HRV、睡眠与恢复监测；皮肤温度"
+        },
+        "sensors": {
+          "specPreview": [
+            "双模块",
+            "BioTracker 6.0 PPG",
+            "加速度",
+            "陀螺仪",
+            "温度",
+            "地磁"
+          ],
+          "detail": "Helio Core Motion HR：BioTracker 6.0 PPG、加速度、陀螺仪、温度、地磁；Helio Core Motion Waist：加速度、陀螺仪、地磁"
+        },
+        "sports": {
+          "specPreview": [
+            "50+运动模式"
+          ],
+          "detail": "Helio Core Motion HR 50+，含8项 HYROX 赛事（官方产品页）；发布新闻稿称全系统60+运动模式"
+        },
+        "body": {
+          "specPreview": [
+            "臂带/腕带 + 腰夹",
+            "双模块"
+          ],
+          "detail": "HR模块11.4g / 腰部模块10.7g；套装含 Helio Core Motion HR、Helio Core Motion Waist、Helio Pro Clip、腕带、臂带和磁吸充电头"
+        },
+        "compatibility": [
+          "Android 8.0+",
+          "iOS 17.0+"
+        ],
+        "extra": "发布时完整 Hybrid Training System 需搭配 Amazfit Balance 3 或 Balance Ultra；可无屏独立记录并同步 Zepp App；支持 BioCharge/HybridCharge；无月度订阅"
+      }
+    }
+  ]
+}

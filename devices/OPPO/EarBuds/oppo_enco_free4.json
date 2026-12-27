@@ -1,0 +1,50 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "OPPO Enco Free4",
+    "en_US": "OPPO Enco Free4"
+  },
+  "sku": [
+    {
+      "sku_name": "水漾蓝",
+      "model": "ETED1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20250410/2900d0251916f3f96c455ce64cbda2be1733146445.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "入耳式真无线降噪耳机",
+        "driver": "11mm 复合振膜低音单元 + 6mm 平面振膜高音单元，同轴双动圈",
+        "bluetooth": "Bluetooth 5.4",
+        "anc": "支持 55dB 主动降噪，5500Hz 超宽频；智能自适应模式",
+        "battery": "AAC 降噪关单耳 11h / 综合 45h；降噪开单耳 6h / 综合 24h；LHDC 降噪关 9h / 37h，降噪开 5.5h / 22h",
+        "charging": "USB Type-C；耳机约 50 分钟充满，整机约 80 分钟充满",
+        "codec": "LHDC 5.0 / AAC / SBC",
+        "frequency_response": "15Hz-40kHz",
+        "ip_rating": "IP55",
+        "weight": "单耳约 4.7g / 整机约 39.57g（±1g）",
+        "mic": "三麦 AI 通话降噪",
+        "dual_device": "支持 设备双连",
+        "charging_case": "USB Type-C；不支持无线充电",
+        "extra": "北欧丹拿联合调音；55dB 降噪深度、5500Hz 超宽频；人声消噪能力提升 200%；智能自适应模式（降噪/通透无缝切换）；滑动调节音量；智能翻译耳机；佩戴检测；Hi-Res Audio Wireless 认证"
+      }
+    },
+    {
+      "sku_name": "星瀚银（丹拿版）",
+      "model": "ETED1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20250410/0bee5f69d8f68d7decd38ba6b0062bff77153042.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    },
+    {
+      "sku_name": "珠光白",
+      "model": "ETED1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20250812/1b15182c1f144607664a44fdac6f2904-345058381.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "OPPO Enco X3",
+    "en_US": "OPPO Enco X3"
+  },
+  "sku": [
+    {
+      "sku_name": "雅黑 有线充版",
+      "model": "ETEB2",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20241014/8db760726583324c0ffd63f566740f0d960199134.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "入耳式真无线降噪耳机",
+        "driver": "11mm 低音单元 + 6mm 高音单元 同轴双动圈，定制双 DAC 分频驱动",
+        "bluetooth": "Bluetooth 5.4",
+        "anc": "支持 50dB 自适应主动降噪，5500Hz 超宽频",
+        "battery": "单耳约 10h / 综合续航 43h（降噪关）；充电 10 分钟可听 3.5 小时",
+        "battery_capacity": "耳机 58mAh / 充电盒 566mAh",
+        "charging": "USB Type-C 有线充电；有线充版不支持无线充电",
+        "codec": "LHDC 5.0 / AAC / SBC",
+        "frequency_response": "10Hz-40kHz",
+        "ip_rating": "IP55",
+        "weight": "单耳约 5.3g（±0.2g）",
+        "mic": "3 麦克风 + VPU 骨传导语音拾音器",
+        "spatial_audio": "支持 不限设备空间音频（头部追踪）",
+        "wireless_charging": "不支持",
+        "extra": "实时 AI 人声消噪算法；AI 通话摘要；颈椎健康监测；50dB 最高主动降噪；5500Hz 超宽频降噪；LHDC 5.0；不限设备、不限音源的空间音频；耳机本体支持触控；雅黑/米白两色"
+      }
+    },
+    {
+      "sku_name": "米白 有线充版",
+      "model": "ETEB2",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20241223/882f4b63ef31e5606aef193a3ce47afc328492256.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    },
+    {
+      "sku_name": "雅黑 无线充版",
+      "model": "ETEB1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20241014/8db760726583324c0ffd63f566740f0d960199134.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false,
+      "specs": {
+        "charging": "USB Type-C 有线充电；支持无线充电",
+        "wireless_charging": "支持（最高 10W 无线充电）"
+      }
+    },
+    {
+      "sku_name": "米白 无线充版",
+      "model": "ETEB1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20241223/882f4b63ef31e5606aef193a3ce47afc328492256.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false,
+      "specs": {
+        "charging": "USB Type-C 有线充电；支持无线充电",
+        "wireless_charging": "支持（最高 10W 无线充电）"
+      }
+    }
+  ]
+}

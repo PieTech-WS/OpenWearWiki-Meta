@@ -1,0 +1,34 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "Xiaomi 开放式耳机",
+    "en_US": "Xiaomi OpenWear Stereo"
+  },
+  "sku": [
+    {
+      "sku_name": "开放式耳机",
+      "model": "M2319E1",
+      "images": [
+        "https://i02.appmifile.com/702_operatorx_operatorx_opx/08/07/2024/ca97ce9ed7d50ffceacc6b447ebe7297.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "codename": "N74A",
+        "type": "开放式挂耳",
+        "driver": "17×12mm 动圈 + 10mm 防漏音驱动单元",
+        "bluetooth": "Bluetooth 5.3",
+        "anc": "不支持",
+        "battery": "单耳 7.5h / 综合续航 38.5h",
+        "battery_capacity": "耳机 60mAh / 充电盒 788mAh",
+        "charging": "Type-C",
+        "codec": "LHDC（最高 96kHz/24bit，限部分小米机型）",
+        "frequency_response": "20Hz-40kHz",
+        "ip_rating": "IP54",
+        "weight": "单耳约 9.6g / 整机约 88g",
+        "mic": "双麦克风 + AI 通话降噪（波束成形）",
+        "extra": "Hi-Res Audio Wireless 认证、LHDC 高清编解码（最高 96kHz）、DLC 类金刚石振膜、独立 10mm 防漏音驱动单元（25cm 防漏音）、低频增强算法、动态范围控制、镍钛记忆合金耳挂、音频共享、通话降噪、快捷语音助手/拍照"
+      }
+    }
+  ]
+}

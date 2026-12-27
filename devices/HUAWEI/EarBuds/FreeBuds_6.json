@@ -1,0 +1,63 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "HUAWEI FreeBuds 6",
+    "en_US": "HUAWEI FreeBuds 6"
+  },
+  "notice": {
+    "title": "产品定位",
+    "text": "2025年3月发布的半开放式真无线耳机（悦彰耳机），采用 11mm 四磁体动圈 + 微平板高音双单元，支持 2.3Mbps 无损传输、半开放轻降噪与头部跟踪空间音频。"
+  },
+  "actions": [
+    {
+      "title": "华为官网产品页",
+      "description": "查看 HUAWEI FreeBuds 6 官方详情。",
+      "href": "https://consumer.huawei.com/cn/headphones/freebuds6/"
+    }
+  ],
+  "sku": [
+    {
+      "sku_name": "星空黑",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds6/list/list-black.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "半开放式",
+        "driver": "11mm 四磁体动圈单元 + 微平板高音单元（官方称“超感知原声双单元”）",
+        "bluetooth": "Bluetooth 5.2",
+        "anc": "支持 半开放轻降噪（主动降噪）、通话降噪、动态 EQ、模拟分频技术",
+        "battery": "声音质量优先：降噪关 单耳 5.5h / 综合 32h，降噪开 4.0h / 24h；连接稳定优先：降噪关 6.0h / 36h，降噪开 4.5h / 27h",
+        "battery_capacity": "单耳 39.5mAh（最小） / 充电盒 510mAh（最小）",
+        "charging": "USB Type-C 有线；充电盒支持无线充电；有线约 45 分钟（仅充电盒/耳机和充电盒），无线约 150 分钟（仅充电盒）",
+        "codec": "L2HC / LDAC（官方产品页无损说明提及）；官方规格页未列完整编码格式列表",
+        "ip_rating": "耳机 IP54（充电盒不支持防尘抗水）",
+        "weight": "单耳约 4.9g / 充电盒约 40.3g",
+        "mic": "支持通话降噪（官方称双向静谧通话）",
+        "dual_device": "支持 蓝牙双设备连接；HarmonyOS 3.0 及以上支持多设备连接",
+        "spatial_audio": "支持 头部跟踪空间音频（需适配 HarmonyOS 设备与华为音乐 app）",
+        "wireless_charging": "支持 充电盒无线充电",
+        "extra": "半开放式佩戴；原声双单元（四磁体动圈 + 微平板高音）；2.3Mbps 无损传输、最高 48kHz/24bit、HWA Lossless 与 Hi-Res Audio Wireless 认证；头部跟踪空间音频；半开放轻降噪；动态 EQ；游戏低时延约 90ms；骨声纹传感器；L2HC/LDAC；部分功能依赖适配机型与系统版本。"
+      }
+    },
+    {
+      "sku_name": "天际白",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds6/list/list-white.png"
+      ]
+    },
+    {
+      "sku_name": "极光紫",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds6/list/list-purple.png"
+      ]
+    },
+    {
+      "sku_name": "玫瑰金",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds6/list/list-gold.png"
+      ]
+    }
+  ]
+}

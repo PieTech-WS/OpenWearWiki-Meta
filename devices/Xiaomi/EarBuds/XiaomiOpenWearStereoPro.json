@@ -1,0 +1,37 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "Xiaomi 开放式耳机 Pro",
+    "en_US": "Xiaomi OpenWear Stereo Pro"
+  },
+  "sku": [
+    {
+      "sku_name": "开放式耳机 Pro",
+      "model": "M2503E1",
+      "images": [
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-pub/202506261253_d2007a658a1eaad730ed34f47b30740d.png",
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-pub/202506261253_346471c5f8e5d3dd581edf329e9df63d.png",
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-pub/202506261253_8ebd0e7d0f22fc4ff3d7a6baa2fe336a.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "codename": "O74",
+        "type": "开放式挂耳",
+        "driver": "五单元声学系统：18×13mm 动圈 + 双动铁 + 压电陶瓷高音 + 10mm 防漏音驱动单元",
+        "bluetooth": "Bluetooth 5.4",
+        "anc": "不支持（支持主动防漏音）",
+        "battery": "单耳 8.5h / 综合续航 45h；充电 10 分钟可听歌 2 小时",
+        "battery_capacity": "耳机 56mAh / 充电盒 700mAh",
+        "charging": "Type-C；不支持充电盒无线充电；约 120 分钟充满；充电 10 分钟可听歌 2 小时",
+        "codec": "AAC / SBC / LHDC（中国版）；LDAC（全球版，部分机型）",
+        "frequency_response": "20Hz-40kHz",
+        "ip_rating": "IP54（仅耳机）",
+        "weight": "单耳约 9.7g / 整机约 72g",
+        "dual_device": "支持 双设备连接",
+        "spatial_audio": "支持 空间音频（360° 头部追踪）",
+        "extra": "哈曼 AudioEFX 联合调音（两套专属 EQ）、行业首发开放式五单元声学系统、双动铁 + 压电陶瓷高音、0.6mm 超纤细柔性记忆钛丝、主动防漏音系统（25cm 内 360° 防漏音）、内置录音、AI 字幕实时转写/翻译、音频共享、AI 助手快捷唤醒；编解码官方口径冲突：中国版写 LHDC、全球版写 LDAC，以实际版本为准"
+      }
+    }
+  ]
+}

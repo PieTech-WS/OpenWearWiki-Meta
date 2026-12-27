@@ -8,7 +8,7 @@
   "sku": [
     {
       "sku_name": "Buds 4 标准版",
-      "model": "M2213E1",
+      "model": "M2137E1",
       "images": [
         "resource/redmi_buds4白色.png",
         "resource/redmi_buds4黑色.png",
@@ -28,7 +28,7 @@
     },
     {
       "sku_name": "Buds 4 活力版",
-      "model": "M2232E1",
+      "model": "M2310E1",
       "images": [
         "resource/redmi_buds4_active黑色.png",
         "resource/redmi_buds4_active白色.png"
@@ -48,7 +48,7 @@
     },
     {
       "sku_name": "Buds 4 青春版",
-      "model": "M2233E1",
+      "model": "M2231E1",
       "images": [
         "resource/redmi_buds4_youth晴雪白.png",
         "resource/redmi_buds4_youth子夜黑.png",
@@ -70,7 +70,7 @@
     },
     {
       "sku_name": "Buds 4 Pro",
-      "model": "M2214E1",
+      "model": "M2132E1",
       "images": [
         "resource/redmi_buds4pro镜湖白.png",
         "resource/redmi_buds4pro极夜黑.png"
@@ -90,7 +90,7 @@
     },
     {
       "sku_name": "Buds 4 Pro 哈利·波特版",
-      "model": "M2214E1",
+      "model": "M2132E1",
       "images":[
         "resource/redmi_buds4pro_hp哈利波特版.png"
       ],

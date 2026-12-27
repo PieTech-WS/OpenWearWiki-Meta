@@ -1,0 +1,201 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "HUAWEI WATCH 6",
+    "en_US": "HUAWEI WATCH 6"
+  },
+  "notice": {
+    "title": "产品定位",
+    "text": "2026年9月发布的标准版智能手表，主打轻薄设计与智慧健康，提供 42mm 与 46mm 两种尺寸；搭载 HarmonyOS 7.0、升级 X-TAP 智感窗与最高 3000nits 的球面蓝宝石玻璃表镜。"
+  },
+  "actions": [
+    {
+      "title": "华为官网产品页",
+      "description": "查看 HUAWEI WATCH 6 官方详情。",
+      "href": "https://consumer.huawei.com/cn/wearables/watch-6/"
+    }
+  ],
+  "sku": [
+    {
+      "sku_name": "42mm 幻月黑",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-6/list/42mm/black.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "size": {
+          "specPreview": [
+            "42.3×42.3×10.2mm",
+            "约 38g"
+          ],
+          "detail": "42.3 mm × 42.3 mm × 10.2 mm；约 38 g（不含表带）。"
+        },
+        "display": {
+          "specPreview": [
+            "1.38 英寸 LTPO 2.0 AMOLED",
+            "466×466",
+            "3000nits"
+          ],
+          "detail": "1.38 英寸 LTPO 2.0 AMOLED 屏幕，分辨率 466×466、PPI 338，峰值亮度 3000nits，球面蓝宝石玻璃表镜。"
+        },
+        "battery": {
+          "specPreview": [
+            "全能模式常规 3 天",
+            "省电模式最长 7 天"
+          ],
+          "detail": "42mm：全能模式常规使用 3 天、开启 AOD 最长 2 天；省电模式轻度使用 7 天、常规 5 天、AOD 3 天。支持无线充电（HUAWEI WATCH 无线超级快充底座 第二代 USB-C）；官方称充电 15 分钟可使用一整天。"
+        },
+        "os": {
+          "specPreview": [
+            "HarmonyOS 7.0"
+          ],
+          "detail": "搭载 HarmonyOS 7.0，支持腕上小艺、智慧手势、AI 运动健康解读等；可连接 HarmonyOS 2.0 及以上、Android 9.0 及以上、iOS 13.0 及以上设备。"
+        },
+        "sensor": {
+          "specPreview": [
+            "光学心率/心电/温度",
+            "X-TAP 智感窗",
+            "气压/环境光/加速度/陀螺/地磁/深度计"
+          ],
+          "detail": "配备光学心率、心电、温度、气压、环境光、加速度、陀螺、地磁传感器与深度计，搭载升级 12 通道 PPG 模组的 X-TAP 智感窗；支持一键微体检（60 秒、最多 20 项指标）、睡眠呼吸暂停检测及高尿酸、血糖健康等研究。"
+        },
+        "waterproof": {
+          "specPreview": [
+            "5ATM",
+            "IP69",
+            "40 米自由潜"
+          ],
+          "detail": "支持 5ATM、IP69 防护，符合 EN13319 标准可支持最大深度 40 米的自由潜；不适用于热水淋浴、温泉、桑拿、水肺潜水等场景。"
+        },
+        "positioning": {
+          "specPreview": [
+            "双频五星定位"
+          ],
+          "detail": "支持 GPS（L1+L5 双频）/GLONASS/北斗（B1I+B1C+B2a）/GALILEO（E1+E5a）/QZSS（L1+L5 双频）。"
+        },
+        "connectivity": {
+          "specPreview": [
+            "蓝牙 5.2",
+            "星闪",
+            "NFC",
+            "WLAN",
+            "eSIM"
+          ],
+          "detail": "支持蓝牙 5.2、星闪、NFC、2.4GHz+5GHz WLAN 与 eSIM 独立通信；支持手表手机双向远程查找、腕上车钥匙、腕上支付等。"
+        },
+        "material": {
+          "specPreview": [
+            "铝合金前壳",
+            "氟橡胶表带"
+          ],
+          "detail": "42mm：前壳铝合金，后壳高性能纤维增强复合材料；黑色氟橡胶表带（HUAWEI EasyCross 易扣表带）；球面蓝宝石玻璃表镜。"
+        }
+      }
+    },
+    {
+      "sku_name": "42mm 晨曦金",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-6/list/42mm/gold.png"
+      ],
+      "specs": {
+        "material": {
+          "specPreview": [
+            "铝合金前壳",
+            "氟橡胶表带"
+          ],
+          "detail": "42mm：前壳铝合金，后壳高性能纤维增强复合材料；粉色氟橡胶表带（HUAWEI EasyCross 易扣表带）；球面蓝宝石玻璃表镜。"
+        }
+      }
+    },
+    {
+      "sku_name": "42mm 凝霜白",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-6/list/42mm/white.png"
+      ],
+      "specs": {
+        "material": {
+          "specPreview": [
+            "铝合金前壳",
+            "素皮复合表带"
+          ],
+          "detail": "42mm：前壳铝合金，后壳高性能纤维增强复合材料；白色素皮复合表带；球面蓝宝石玻璃表镜。"
+        }
+      }
+    },
+    {
+      "sku_name": "46mm 苍穹黑",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-6/list/46mm/black.png"
+      ],
+      "specs": {
+        "size": {
+          "specPreview": [
+            "46.4×46.4×10.9mm",
+            "约 60g"
+          ],
+          "detail": "46.4 mm × 46.4 mm × 10.9 mm；约 60 g（不含表带）。"
+        },
+        "display": {
+          "specPreview": [
+            "1.5 英寸 LTPO 2.0 AMOLED",
+            "466×466",
+            "3000nits"
+          ],
+          "detail": "1.5 英寸 LTPO 2.0 AMOLED 屏幕，分辨率 466×466、PPI 310，峰值亮度 3000nits，球面蓝宝石玻璃表镜。"
+        },
+        "battery": {
+          "specPreview": [
+            "全能模式常规 4.5 天",
+            "省电模式最长 11 天"
+          ],
+          "detail": "46mm：全能模式常规使用 4.5 天、开启 AOD 最长 3 天；省电模式轻度使用 11 天、常规 7 天、AOD 4.5 天。支持无线充电（HUAWEI WATCH 无线超级快充底座 第二代 USB-C）；官方称充电 15 分钟可使用一整天。"
+        },
+        "material": {
+          "specPreview": [
+            "不锈钢前壳",
+            "氟橡胶表带"
+          ],
+          "detail": "46mm：前壳不锈钢，后壳高性能纤维增强复合材料；黑色氟橡胶表带（HUAWEI EasyCross 易扣表带）；球面蓝宝石玻璃表镜。"
+        }
+      }
+    },
+    {
+      "sku_name": "46mm 天青蓝",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-6/list/46mm/blue.png"
+      ],
+      "specs": {
+        "size": {
+          "specPreview": [
+            "46.4×46.4×10.9mm",
+            "约 60g"
+          ],
+          "detail": "46.4 mm × 46.4 mm × 10.9 mm；约 60 g（不含表带）。"
+        },
+        "display": {
+          "specPreview": [
+            "1.5 英寸 LTPO 2.0 AMOLED",
+            "466×466",
+            "3000nits"
+          ],
+          "detail": "1.5 英寸 LTPO 2.0 AMOLED 屏幕，分辨率 466×466、PPI 310，峰值亮度 3000nits，球面蓝宝石玻璃表镜。"
+        },
+        "battery": {
+          "specPreview": [
+            "全能模式常规 4.5 天",
+            "省电模式最长 11 天"
+          ],
+          "detail": "46mm：全能模式常规使用 4.5 天、开启 AOD 最长 3 天；省电模式轻度使用 11 天、常规 7 天、AOD 4.5 天。支持无线充电（HUAWEI WATCH 无线超级快充底座 第二代 USB-C）；官方称充电 15 分钟可使用一整天。"
+        },
+        "material": {
+          "specPreview": [
+            "不锈钢前壳",
+            "氟橡胶表带"
+          ],
+          "detail": "46mm：前壳不锈钢，后壳高性能纤维增强复合材料；蓝色氟橡胶表带（HUAWEI EasyCross 易扣表带）；球面蓝宝石玻璃表镜。"
+        }
+      }
+    }
+  ]
+}

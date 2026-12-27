@@ -1,0 +1,71 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "model": "M2609W1",
+  "name": { "zh_CN": "Xiaomi Watch 6", "en_US": "Xiaomi Watch 6" },
+  "device_type": "手表",
+  "sku": [
+    {
+      "sku_name": "蓝牙版 跃动绿",
+      "model": "M2609W1",
+      "images": [
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/9ACC8E20D3065312AC3D307D4246CC4A_1796881522657.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "model": "M2609W1",
+        "codename": "q61",
+        "os": ["Xiaomi HyperOS 4"],
+        "platform": ["Qualcomm Snapdragon W5 Gen 1", "BES2800 低功耗处理器"],
+        "storage": ["2GB RAM", "32GB ROM"],
+        "display": ["1.54 英寸 AMOLED 柔性屏", "480 x 480 PX", "311 PPI", "全局亮度 1500 nits", "局部峰值亮度 3000 nits", "蓝宝石玻璃"],
+        "battery": ["1200mAh", "约 90 分钟充满", "性能模式常规监测最长 7 天", "性能模式 AOD 常规监测最长 5 天", "省电模式至长使用场景最长 21 天", "省电模式常规监测最长 14 天", "省电模式 AOD 常规监测最长 10 天"],
+        "connectivity": ["2.4GHz Wi-Fi", "NFC", "蓝牙通话"],
+        "bluetooth": "BT/BLE 5.4",
+        "wifi_support": "支持",
+        "wifi_detail": "2.4GHz Wi-Fi",
+        "positioning": "北斗、GPS、GLONASS、Galileo、QZSS",
+        "atm": "5ATM",
+        "water_resistance": "5ATM",
+        "frame_material": "钛合金表体 + 蓝宝石玻璃盖板",
+        "weight": "约 47g（不含表带）",
+        "charging": "触点磁吸式",
+        "compatibility": ["Android 8.0 及以上", "iOS 14.0 及以上"],
+        "sensors": ["PPG（心率、血氧）", "ECG", "EMG", "加速度计", "陀螺仪", "环境光", "电子罗盘", "气压计"]
+      }
+    },
+    {
+      "sku_name": "蓝牙版 龙胆蓝",
+      "model": "M2609W1",
+      "images": [
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/EA05F615B5D54051D5C1DF56986C32DC_1796881530679.png"
+      ]
+    },
+    {
+      "sku_name": "eSIM版 大象灰",
+      "model": "M2522W1",
+      "images": [
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/F18EDDBDE91D9BF66DE28D2689EE29F8_1796881543652.png"
+      ],
+      "setAsNormalSKU": false,
+      "specs": {
+        "model": "M2522W1",
+        "codename": "q61lte",
+        "connectivity": ["eSIM", "2.4GHz Wi-Fi", "NFC", "蓝牙通话"]
+      }
+    },
+    {
+      "sku_name": "eSIM版 黑色",
+      "model": "M2522W1",
+      "images": [
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/E80A11A7F4F8FA1C09B91DCE3362660A_1796881549368.png"
+      ],
+      "setAsNormalSKU": false,
+      "specs": {
+        "model": "M2522W1",
+        "codename": "q61lte",
+        "connectivity": ["eSIM", "2.4GHz Wi-Fi", "NFC", "蓝牙通话"]
+      }
+    }
+  ]
+}

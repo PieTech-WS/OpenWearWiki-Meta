@@ -1,0 +1,52 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "OPPO Enco Air5s",
+    "en_US": "OPPO Enco Air5s"
+  },
+  "sku": [
+    {
+      "sku_name": "月光白",
+      "model": "ETEF1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260518/99844d441084b0a69ccc71e558998f63-957907056.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "半入耳式真无线降噪耳机",
+        "driver": "12mm 高解析动圈单元",
+        "bluetooth": "Bluetooth 6.0",
+        "anc": "支持 实时自适应主动降噪（智能切换、深度降噪、轻度降噪、通透模式）",
+        "battery": "关闭ANC 单耳 9h / 综合 48h；开启ANC 单耳 4.5h / 综合 25h；充电 10 分钟可听 2 小时",
+        "battery_capacity": "耳机 40.5mAh / 充电盒 530mAh",
+        "charging": "USB Type-C",
+        "codec": "AAC / SBC",
+        "frequency_response": "20Hz-20kHz",
+        "ip_rating": "IP55",
+        "weight": "单耳约 3.9g（±0.2g）/ 整机约 38.7g（±2g）；整机尺寸 52.19×24.66×57.19mm",
+        "mic": "三麦 AI 通话降噪（3 个麦克风）",
+        "dual_device": "支持 跨设备双连",
+        "spatial_audio": "支持 全设备空间音效",
+        "charging_case": "USB Type-C 充电",
+        "extra": "单耳 3.9g 半入耳；实时自适应 ANC；全设备空间音效；自适应听感优化；遥控拍照；AI 翻译；AI 助手；滑动调节音量；音频共享；德国莱茵 TÜV 电池耐用认证（1000 次循环）"
+      }
+    },
+    {
+      "sku_name": "暗夜黑",
+      "model": "ETEF1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260518/7999d3d629c4d7bb9ff39653ab9998a4767210875.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    },
+    {
+      "sku_name": "星光紫",
+      "model": "ETEF1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260518/4d72a86dcf6e46f244ab6e386318b42f-1497724624.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    }
+  ]
+}

@@ -2,13 +2,13 @@
   "SchemaVersion": 1,
   "Type": "product_wiki",
   "name": {
-    "zh_CN": "REDMI Buds 7",
-    "en_US": "REDMI Buds 7"
+    "zh_CN": "REDMI Buds 7S",
+    "en_US": "REDMI Buds 7S"
   },
   "sku": [
     {
       "sku_name": "Buds 7S",
-      "model": "M2501E1",
+      "model": "M2455E1",
       "images": [
         "resource/redmi_buds7s晴雪白.png",
         "resource/redmi_buds7s浅湖青.png",
@@ -18,12 +18,18 @@
       "specs": {
         "codename": "redmi.buds.7s",
         "type": "半入耳式",
-        "driver": "12.4mm 镀钛 + 5.5mm 微压电陶瓷 双单元",
+        "driver": "12.4mm 镀钛动圈 + 5.5mm 微压电陶瓷 双单元",
         "bluetooth": "Bluetooth 5.4",
-        "anc": "支持 两档降噪",
-        "battery": "综合续航 32h",
-        "codec": "SBC / AAC / LHDC",
-        "ip_rating": "IP54"
+        "anc": "支持，双麦自适应主动降噪（深度/均衡两档）",
+        "battery": "降噪关 单耳 6.5h / 综合 32h",
+        "charging": "Type-C；约 90 分钟充满；充电 10 分钟可听歌 2 小时",
+        "codec": "SBC / AAC",
+        "ip_rating": "IP54",
+        "weight": "单耳约 4.1g / 整机约 41.4g",
+        "mic": "双麦通话降噪，最高 9m/s 抗风噪",
+        "dual_device": "支持",
+        "charging_case": "不支持无线充电",
+        "extra": "5 档 EQ + 自定义 EQ；手机端空间音频；佩戴检测；触控；音频共享；小米澎湃智联；云隙光灯效 2.0"
       }
     }
   ]

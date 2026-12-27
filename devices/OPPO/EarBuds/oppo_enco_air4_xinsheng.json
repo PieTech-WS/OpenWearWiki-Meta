@@ -1,0 +1,48 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "OPPO Enco Air4 新声版",
+    "en_US": "OPPO Enco Air4 新声版"
+  },
+  "sku": [
+    {
+      "sku_name": "润玉白",
+      "model": "ETEG1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20250514/4163a26b18e57cd33c9536dedb5732a1518328539.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "半入耳式真无线耳机",
+        "driver": "12.4mm 动圈单元",
+        "bluetooth": "Bluetooth 5.4",
+        "anc": "不支持",
+        "battery": "单耳 9.5h / 综合续航 48h；充电 10 分钟可听 3 小时",
+        "charging": "USB Type-C；支持快充，充电 10 分钟补能 3 小时",
+        "codec": "AAC / SBC",
+        "frequency_response": "20Hz-20kHz",
+        "ip_rating": "IP55",
+        "weight": "单耳约 3.8g（±0.2g）/ 整机约 39.2g（±1g）；充电盒约 31.6g（±1g）",
+        "dual_device": "支持 设备双连接",
+        "extra": "半透果冻仓；半入耳形态；12.4mm 动圈；48 小时综合续航；9.5 小时单次续航；扬声器灵敏度 123dB@1kHz；IP55；设备双连接"
+      }
+    },
+    {
+      "sku_name": "冰透绿",
+      "model": "ETEG1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20250514/d95753a76d311f69458e269d07bdab2e2141552566.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    },
+    {
+      "sku_name": "云雾黑",
+      "model": "ETEG1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20250714/daeeda268b6231d90f9acaad4caed25e-1349023445.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    }
+  ]
+}

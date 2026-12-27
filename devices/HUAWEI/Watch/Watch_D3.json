@@ -1,0 +1,148 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "HUAWEI WATCH D3",
+    "en_US": "HUAWEI WATCH D3"
+  },
+  "notice": {
+    "title": "产品定位",
+    "text": "2026年9月上市的新一代血压健康手表（腕部动态血压记录仪），支持 24 小时动态血压监测与单次血压测量；机身厚度 11.3mm，配备 1.92 英寸 AMOLED 屏，常规使用约 6 天续航。"
+  },
+  "actions": [
+    {
+      "title": "华为官网产品页",
+      "description": "查看 HUAWEI WATCH D3 官方详情。",
+      "href": "https://consumer.huawei.com/cn/wearables/watch-d3/"
+    }
+  ],
+  "sku": [
+    {
+      "sku_name": "曜石黑 标准版",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-d3/list/black.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "display": {
+          "specPreview": [
+            "1.92 英寸 AMOLED",
+            "480×408",
+            "3000nits"
+          ],
+          "detail": "1.92 英寸 AMOLED 彩色屏幕，分辨率 480×408、PPI 328，峰值亮度 3000nits；官方称屏占比提升 6.4%。"
+        },
+        "size": {
+          "specPreview": [
+            "11.3mm 厚度",
+            "约 40g"
+          ],
+          "detail": "46.5 × 41 × 11.3 mm（11.3mm 为最薄处，不含传感器区域）；约 40 g（不含表带）；适用腕围 130–210mm（M 码 130–160mm，L 码 161–210mm）。"
+        },
+        "battery": {
+          "specPreview": [
+            "常规使用约 6 天",
+            "动态血压约 1 天"
+          ],
+          "detail": "官方规格页未列电池容量；常规使用场景续航约 6 天，开启动态血压测量（监测频率 15 分钟）续航约 1 天；产品页称约 75 分钟充满。"
+        },
+        "material": {
+          "specPreview": [
+            "铝合金表壳",
+            "黑色 HNBR 表带"
+          ],
+          "detail": "铝合金表壳（黑色）；黑色 HNBR 表带；采用 25.5mm 更窄力学气囊设计。"
+        },
+        "sensor": {
+          "specPreview": [
+            "心电/光学心率/温度",
+            "高精度压力传感器",
+            "腕带气囊"
+          ],
+          "detail": "加速度、陀螺、地磁、光学心率、气压、环境光、温度、心电传感器；集成高精度压力传感器与腕带气囊进行血压测量。"
+        },
+        "waterproof": {
+          "specPreview": [
+            "IP68"
+          ],
+          "detail": "仅支持 IP68 防尘防水；血压测量需充放气，不适用于游泳、潜水、跳水、淋浴、温泉、桑拿等涉水场景。"
+        },
+        "connectivity": {
+          "specPreview": [
+            "蓝牙 6.0",
+            "NFC"
+          ],
+          "detail": "支持蓝牙 6.0（BR+BLE）、NFC、扬声器与麦克风，支持蓝牙通话。官方规格页未列 Wi-Fi、GNSS，草稿未填。"
+        },
+        "health": {
+          "specPreview": [
+            "动态血压监测",
+            "一键微体检 17 项",
+            "ECG 心电分析"
+          ],
+          "detail": "支持 24 小时周期性动态血压监测、单次血压测量、运动前后血压测量与轻扰动态血压研究；一键微体检报告最多 17 项健康指标；支持心电分析、房颤及早搏风险提示、睡眠呼吸暂停检测及高尿酸、冠心病、血糖等健康研究；官方称获 NMPA 二类医疗器械注册证与计量器具型式批准证书。"
+        }
+      }
+    },
+    {
+      "sku_name": "摩卡金 标准版",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-d3/list/mocha-gold.png"
+      ],
+      "specs": {
+        "material": {
+          "specPreview": [
+            "铝合金表壳",
+            "沙色复合素皮表带"
+          ],
+          "detail": "铝合金表壳（金色）；沙色复合素皮表带；采用 25.5mm 更窄力学气囊设计。"
+        }
+      }
+    },
+    {
+      "sku_name": "羽砂金 标准版",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-d3/list/gold.png"
+      ],
+      "specs": {
+        "material": {
+          "specPreview": [
+            "铝合金表壳",
+            "白色复合素皮表带"
+          ],
+          "detail": "铝合金表壳（浅金色）；白色复合素皮表带；采用 25.5mm 更窄力学气囊设计。"
+        }
+      }
+    },
+    {
+      "sku_name": "摩卡金 尊享款",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-d3/list/mocha-gold.png"
+      ],
+      "specs": {
+        "material": {
+          "specPreview": [
+            "铝合金表壳",
+            "沙色复合素皮表带"
+          ],
+          "detail": "铝合金表壳（金色）；沙色复合素皮表带；采用 25.5mm 更窄力学气囊设计。尊享款为官方购买指引列出的独立款式，2026-10-18 开售，首发价 3488 元。"
+        }
+      }
+    },
+    {
+      "sku_name": "羽砂金 尊享款",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-d3/list/gold.png"
+      ],
+      "specs": {
+        "material": {
+          "specPreview": [
+            "铝合金表壳",
+            "白色复合素皮表带"
+          ],
+          "detail": "铝合金表壳（浅金色）；白色复合素皮表带；采用 25.5mm 更窄力学气囊设计。尊享款为官方购买指引列出的独立款式，2026-10-18 开售，首发价 3488 元。"
+        }
+      }
+    }
+  ]
+}

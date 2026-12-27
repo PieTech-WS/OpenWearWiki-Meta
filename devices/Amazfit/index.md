@@ -20,6 +20,7 @@
 ## T-Rex 系列
 | [Amazfit T-Rex Ultra 2](/ProductWiki/devices/Amazfit/T-Rex/amazfit_t_rex_ultra_2) |
 | ----- |
+| [Amazfit T-Rex Dual Solar](/ProductWiki/devices/Amazfit/T-Rex/amazfit_t_rex_dual_solar) |
 | [Amazfit T-Rex 3 Pro (48mm)](/ProductWiki/devices/Amazfit/T-Rex/amazfit_t_rex_3_pro_48mm) |
 | [Amazfit T-Rex 3 Pro (44mm)](/ProductWiki/devices/Amazfit/T-Rex/amazfit_t_rex_3_pro_44mm) |
 | [Amazfit T-Rex 3](/ProductWiki/devices/Amazfit/T-Rex/amazfit_t_rex_3) |
@@ -62,3 +63,16 @@
 ## 手环
 | [Amazfit Band 7](/ProductWiki/devices/Amazfit/Band/amazfit_band_7) |
 | ----- |
+
+## Helio 系列
+| [Amazfit Helio Strap Pro](/ProductWiki/devices/Amazfit/Helio/amazfit_helio_strap_pro) |
+| ----- |
+| [Amazfit Helio Strap](/ProductWiki/devices/Amazfit/Helio/amazfit_helio_strap) |
+| [Amazfit Helio Ring](/ProductWiki/devices/Amazfit/Helio/amazfit_helio_ring) |
+
+## 耳机
+| [Amazfit Up](/ProductWiki/devices/Amazfit/EarBuds/amazfit_up) |
+| ----- |
+| [Amazfit PowerBuds Pro](/ProductWiki/devices/Amazfit/EarBuds/amazfit_powerbuds_pro) |
+| [Amazfit PowerBuds](/ProductWiki/devices/Amazfit/EarBuds/amazfit_powerbuds) |
+| [Amazfit ZenBuds](/ProductWiki/devices/Amazfit/EarBuds/amazfit_zenbuds) |

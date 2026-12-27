@@ -1,0 +1,34 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "Xiaomi 骨传导耳机",
+    "en_US": "Xiaomi Bone Conduction Headphones"
+  },
+  "sku": [
+    {
+      "sku_name": "骨传导耳机",
+      "model": "GCDEJ01LS",
+      "images": [
+        "../Res/3.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "骨传导耳机",
+        "driver": "骨传导振动单元",
+        "bluetooth": "Bluetooth 5.2",
+        "anc": "不支持",
+        "battery": "约 12h 续航；充电 10 分钟可听歌 2 小时",
+        "battery_capacity": "165mAh",
+        "charging": "Type-C；约 2 小时充满",
+        "codec": "SBC / aptX / aptX Adaptive",
+        "frequency_response": "20Hz-20kHz",
+        "ip_rating": "IP66",
+        "weight": "约 28g",
+        "mic": "双麦通话降噪（CVC）",
+        "dual_device": "支持 双设备连接",
+        "extra": "不入耳骨传导、续航 12h、延迟低至 85ms（社区文章引述，另有 86ms 口径）、MIUI 弹窗快连、物理按键；2023-01 发布，699 元"
+      }
+    }
+  ]
+}

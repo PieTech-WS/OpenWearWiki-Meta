@@ -1,0 +1,38 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "Xiaomi 耳夹式耳机",
+    "en_US": "Xiaomi Clip"
+  },
+  "sku": [
+    {
+      "sku_name": "耳夹式耳机",
+      "model": "M2529E1",
+      "images": [
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/54E25E3129BE3A3E4407CBF6E103474C_1779282352033.png",
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/2FC96B2704B05D6A9F299C442573EE77_1779282061608.png",
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/D4A26EA19B1E4DCE836E7CE4DFB4BEBC_1779282610796.png",
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/9D2D1F62AE2C59A675BF6827A2394378_1779282071779.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "codename": "Q74U",
+        "type": "耳夹式开放耳机",
+        "driver": "11mm 大尺寸动圈（0.6mm 超大振幅，微晶金属涂层）",
+        "bluetooth": "Bluetooth 5.4",
+        "anc": "不支持",
+        "battery": "单耳 9h / 综合续航 38h（AAC，音乐播放）；通话 6h / 25h",
+        "battery_capacity": "耳机 60mAh / 充电盒 510mAh",
+        "charging": "Type-C；不支持充电盒无线充电；约 120 分钟充满；充电 10 分钟可听歌 4 小时（中国版）",
+        "codec": "AAC / SBC / LHDC 5.0",
+        "frequency_response": "20Hz-48kHz",
+        "ip_rating": "IP57（仅耳机）",
+        "weight": "单耳约 5.5g / 整机约 52.44g",
+        "mic": "3 麦克风 + VPU（骨传导语音拾取）AI 通话降噪，6m/s 抗风噪",
+        "dual_device": "支持 双设备连接（兼容 Apple 设备）",
+        "extra": "超级小爱、支持录音（现场/音视频/通话录音）、查找充电盒发声、佩戴检测、小米澎湃智联、LHDC 5.0、AI 通话降噪、Apple Find My"
+      }
+    }
+  ]
+}

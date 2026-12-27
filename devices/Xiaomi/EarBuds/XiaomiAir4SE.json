@@ -1,0 +1,34 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "小米 Air4 SE",
+    "en_US": "Xiaomi Air4 SE"
+  },
+  "notice": {
+    "title": "参数来源说明",
+    "text": "该型号未找到官方规格页，以下参数来自电商页面、社区及媒体，尚未获得官方确认，仅供参考。"
+  },
+  "sku": [
+    {
+      "sku_name": "Air4 SE",
+      "model": "M2419E1",
+      "images": [
+        "../Res/1.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "codename": "N79",
+        "type": "半入耳式（第三方）",
+        "driver": "14.2mm 动圈（第三方）",
+        "bluetooth": "蓝牙 5.3（第三方）",
+        "anc": "未证实",
+        "battery": "综合约 30h（第三方）；单耳约 6–8h（未证实）",
+        "weight": "单耳约 4g / 含充电盒约 36g（第三方）",
+        "mic": "双麦通话降噪（第三方）",
+        "charging": "USB Type-C；充电盒约 120 分钟充满（第三方）",
+        "extra": "2024-10-29 小米有品开售，139 元；主打 30h 长续航、双麦通话降噪；充电盒约 49×48.6×23mm（第三方）；ANC、编解码、IP 等未证实，待官方复核"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "HUAWEI FreeBuds SE 4 ANC",
+    "en_US": "HUAWEI FreeBuds SE 4 ANC"
+  },
+  "notice": {
+    "title": "产品定位",
+    "text": "2026年5月上市的入门级入耳式降噪耳机，支持深度/均衡/轻度三档主动降噪（全频段平均降噪深度可达 24dB）与约 50 小时综合续航（降噪关）。"
+  },
+  "actions": [
+    {
+      "title": "华为官网产品页",
+      "description": "查看 HUAWEI FreeBuds SE 4 ANC 官方详情。",
+      "href": "https://consumer.huawei.com/cn/headphones/freebuds-se-4-anc/"
+    }
+  ],
+  "sku": [
+    {
+      "sku_name": "陶瓷白",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds-se-4-anc/list/white.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "入耳式",
+        "driver": "10mm 动圈单元",
+        "bluetooth": "Bluetooth 5.4",
+        "anc": "支持 多模式主动降噪（深度/均衡/轻度），全频段平均降噪深度可达 24dB；支持通话降噪、多 EQ",
+        "battery": "降噪关：单耳约 10h / 综合约 50h；降噪开：单耳约 7h / 综合约 35h",
+        "battery_capacity": "单耳 41mAh（最小） / 充电盒 510mAh（最小）",
+        "charging": "USB Type-C 有线；空盒约 110 分钟，耳机在盒约 110 分钟，充电盒给耳机约 60 分钟；官方规格页未列无线充电，草稿未填",
+        "codec": "SBC / AAC / mSBC",
+        "frequency_response": "20Hz–20kHz",
+        "ip_rating": "耳机 IP54（充电盒不抗水）",
+        "weight": "单耳约 4.3g / 充电盒约 36g",
+        "mic": "支持通话降噪（官方未列麦克风数量）",
+        "extra": "三档多模式降噪（深度/均衡/轻度，全频段平均降噪深度可达 24dB）、多 EQ、蓝牙 5.4、蓝牙游戏低时延（需适配华为手机/平板）、三色指示灯、触控操作；降噪关综合续航约 50 小时。"
+      }
+    },
+    {
+      "sku_name": "曜石黑",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds-se-4-anc/list/black.png"
+      ]
+    },
+    {
+      "sku_name": "海岛蓝",
+      "images": []
+    }
+  ]
+}

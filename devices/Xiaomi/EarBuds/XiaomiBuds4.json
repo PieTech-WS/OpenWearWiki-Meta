@@ -1,0 +1,35 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "Xiaomi Buds 4",
+    "en_US": "Xiaomi Buds 4"
+  },
+  "sku": [
+    {
+      "sku_name": "Buds 4",
+      "model": "M2224E1",
+      "images": [
+        "../Res/4.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "codename": "M75A",
+        "type": "半入耳式",
+        "driver": "石墨烯双磁动圈",
+        "bluetooth": "Bluetooth 5.3",
+        "anc": "支持 半入耳主动降噪（智能自适应，平衡耳压）",
+        "battery": "单耳 6h / 综合续航 30h（降噪关）；降噪开 20h",
+        "battery_capacity": "耳机 35mAh / 充电盒 480mAh",
+        "charging": "Type-C；不支持无线充电；充电 10 分钟可听歌 2.5 小时",
+        "codec": "AAC / SBC / LHDC 5.0（部分机型支持，最高 192kHz）",
+        "ip_rating": "IP54（耳机）/ IPX4（充电盒）",
+        "weight": "单耳约 4.4g / 充电盒约 37.65g",
+        "mic": "3 麦克风 + AI 通话降噪，32.4km/h 抗风噪",
+        "dual_device": "支持 双设备连接",
+        "spatial_audio": "支持 独立空间音频（头部追踪）",
+        "extra": "LHDC 5.0、Hi-Res Audio Wireless 认证、动态自适应 EQ 补偿、压感操控、快速配对、小米妙享互联、通透模式；2022-12-11 发布，首发 699 元"
+      }
+    }
+  ]
+}

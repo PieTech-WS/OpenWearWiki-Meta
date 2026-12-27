@@ -1,0 +1,32 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "Xiaomi Air3 SE",
+    "en_US": "Xiaomi Air3 SE"
+  },
+  "notice": {
+    "title": "参数来源说明",
+    "text": "该型号未找到官方规格页，以下部分参数来自第三方页面/百科，尚未获得官方确认，仅供参考。"
+  },
+  "sku": [
+    {
+      "sku_name": "Air3 SE",
+      "model": "M2301E1",
+      "images": [
+        "../Res/2.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "codename": "M79B",
+        "type": "半入耳式（第三方）",
+        "driver": "12mm 复合振膜动圈（第三方）",
+        "bluetooth": "蓝牙 5.3（第三方）",
+        "anc": "未证实（第三方仅称“智能降噪”，不能确认支持主动降噪）",
+        "battery": "约 18–36h 综合续航（第三方口径，未证实）",
+        "mic": "双麦克风通话降噪（第三方）",
+        "extra": "2023-05-19 上市（第三方）；单耳尺寸约 18.2×19.6×32.2mm，充电盒约 55.6×47.3×22.4mm；12mm 复合振膜；双麦通话降噪；其余参数待官方复核"
+      }
+    }
+  ]
+}

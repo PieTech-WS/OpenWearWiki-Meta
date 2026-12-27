@@ -1,0 +1,34 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "Amazfit PowerBuds",
+    "en_US": "Amazfit PowerBuds"
+  },
+  "sku": [
+    {
+      "sku_name": "标准版",
+      "model": "A1965 / A1967",
+      "images": [
+        "https://site-cdn.huami.com/files/amazfit/cn/sku/powerbuds/1_pro_01.png",
+        "https://site-cdn.huami.com/files/amazfit/cn/sku/powerbuds/1_pro_02.png",
+        "https://site-cdn.huami.com/files/amazfit/cn/sku/powerbuds/1_pro_03.png",
+        "https://site-cdn.huami.com/files/amazfit/cn/sku/powerbuds/1_pro_04.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "入耳式（可拆卸磁吸耳挂）",
+        "bluetooth": "Bluetooth 5.0，BLE",
+        "anc": "不支持主动降噪；ENC 双麦通话降噪",
+        "battery": "耳机单次约8小时；充电盒额外约16小时；综合约24小时（心率检测开启、50%音量、AAC模式）",
+        "battery_capacity": "耳机 55mAh / 充电盒 450mAh",
+        "charging": "USB Type-C 充电盒",
+        "ip_rating": "IP55（耳机）",
+        "mic": "ENC 双麦克风通话降噪",
+        "health": "PPG 运动心率监测；过高心率提醒与心率播报（需在 Zepp App 开启）",
+        "compatibility": "Android 5.0+ / iOS 10.0+",
+        "extra": "PPG 运动心率监测（需佩戴右耳）；可拆卸磁吸耳挂；佩戴检测（戴上播放/摘下暂停）；敲击触控；Zepp App"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "model": "M2543T1",
+  "name": { "zh_CN": "Xiaomi Tag", "en_US": "Xiaomi Tag" },
+  "device_type": "防丢器",
+  "sku": [
+    {
+      "sku_name": "BLE 蓝牙版",
+      "model": "M2543T1",
+      "images": [
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/6BFE867174ADEFE8267C5ABF42F77C83_1772450152978.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "model": "M2543T1",
+        "product_type": "防丢追踪器（无线物品追踪器）",
+        "dimensions": "46.5 × 31 × 7.2 mm",
+        "weight": "10 g",
+        "color": "白色（银色边框，自带挂绳孔）",
+        "ip_rating": "IP67",
+        "bluetooth": "Bluetooth 5.4（BLE）",
+        "connectivity": ["BLE 5.4（近距离查找）", "NFC（丢失模式）"],
+        "battery": "CR2032 3V 锂锰纽扣电池（可拆卸，不可充电）",
+        "battery_life": "约 1 年（每天约 4 次声音查找 + 1 次精确查找，实验室数据）",
+        "sensors": ["加速度传感器"],
+        "finder_network": "小米查找设备 或 Apple Find My（二选一，不能同时启用）",
+        "compatibility": ["小米：国行机型，需澎湃OS 3 且 Android 16 及以上，并安装“查找设备”“查找”App", "Apple：iOS / iPadOS 14.5 及以上、macOS 12.5 及以上"],
+        "operating_temperature": "-20℃ ~ 60℃",
+        "uwb": "不支持",
+        "positioning": "无 UWB；支持蓝牙近场查找、播放声音、地图众包定位，无 UWB 精确方向指引",
+        "features": ["内置压电蜂鸣器，可遥控发声查找", "NFC 丢失模式（轻触查看留言）", "陌生 Tag 防跟踪提醒", "分离提醒", "低电量提醒（低于 25%）", "固件升级"],
+        "extra": "Apple Find My 可通过“共享物品”授权他人查看，小米查找设备目前仅本人查看；包装：Xiaomi Tag ×1、使用说明书 ×1"
+      }
+    },
+    {
+      "sku_name": "UWB 版",
+      "model": "M2542T1",
+      "images": [
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/6BFE867174ADEFE8267C5ABF42F77C83_1772450157317.png"
+      ],
+      "setAsNormalSKU": false,
+      "specs": {
+        "model": "M2542T1",
+        "connectivity": ["BLE 5.4（近距离查找）", "NFC（丢失模式）", "UWB 超宽带（精确查找）"],
+        "uwb": "支持 UWB 超宽带技术与精确查找；频段 7163–8812 MHz（工信部型号核准），占用带宽 ≥500 MHz",
+        "positioning": "UWB 精确查找：显示目标距离与方向，官方称距离误差可达分米级；地图查询走查找网络众包定位",
+        "precision_finding_compatibility": "Xiaomi 17 Pro、Xiaomi 17 Pro Max、Xiaomi 17 Ultra"
+      }
+    }
+  ]
+}

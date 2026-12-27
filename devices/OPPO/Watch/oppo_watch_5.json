@@ -1,0 +1,143 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "model": "OWW266",
+  "name": {
+    "zh_CN": "OPPO Watch 5",
+    "en_US": "OPPO Watch 5"
+  },
+  "notice": {
+    "title": "轻薄小方表",
+    "text": "Watch 5 9.2mm/25g 1.85英寸AMOLED 最长续航10天"
+  },
+  "releaseDate": "2026-11",
+  "sku": [
+    {
+      "sku_name": "奇遇紫",
+      "model": "OWW266",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20261106/4978df6be4c836f3a2d1e302f84e68fa-729396322.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "os": {
+          "ref": "oppo/coloros_watch",
+          "display": [
+            "ColorOS Watch 17"
+          ]
+        },
+        "display": {
+          "specPreview": [
+            "1.85\" AMOLED",
+            "390×450",
+            "1500尼特"
+          ],
+          "detail": "1.85英寸AMOLED方形屏 390×450 322PPI 1500尼特（典型值）"
+        },
+        "battery": {
+          "specPreview": [
+            "351mAh",
+            "常规7天 最长10天"
+          ],
+          "detail": "351mAh（典型值）/338mAh（额定值） 常规使用约7天 最长续航10天 屏幕常亮约3天 充满约90分钟"
+        },
+        "waterproof": {
+          "specPreview": [
+            "5ATM",
+            "IP69/IP69K"
+          ],
+          "detail": "5ATM防水 IP69/IP69K防尘防水（海外官网参数）"
+        },
+        "connectivity": {
+          "specPreview": [
+            "蓝牙5.2",
+            "NFC",
+            "单频GNSS"
+          ],
+          "detail": "蓝牙5.2 NFC 单频GNSS（北斗/GPS/Galileo/GLONASS/QZSS） 不支持eSIM"
+        },
+        "health": {
+          "specPreview": [
+            "心率",
+            "血氧",
+            "腕温",
+            "睡眠"
+          ],
+          "detail": "光学心率监测（含高低心率提醒） 全天血氧监测 腕温监测 13项睡眠监测 睡眠评分 睡眠呼吸暂停监测 经期预测 状态评估"
+        },
+        "sensors": {
+          "specPreview": [
+            "光学心率",
+            "光学血氧",
+            "腕温"
+          ],
+          "detail": "光学心率传感器 光学血氧传感器 腕温传感器"
+        },
+        "sports": {
+          "specPreview": [
+            "100+运动模式",
+            "FatMax超燃脂模式"
+          ],
+          "detail": "100+运动模式 FatMax超燃脂模式 实时显示心率、燃脂区间、运动时长及累计燃脂量"
+        },
+        "body": {
+          "specPreview": [
+            "9.2mm",
+            "25g",
+            "航空级铝合金"
+          ],
+          "detail": "航空级铝合金 42×37.27×9.2mm 表体约25g（不含表带）/ 整机约42g（含表带）"
+        },
+        "healthFeatures": {
+          "detail": "FatMax超燃脂模式 状态评估 13项睡眠监测 睡眠呼吸暂停监测 经期预测"
+        },
+        "performance": {
+          "specPreview": [
+            "恒玄 BES2710IBP",
+            "4GB存储"
+          ],
+          "detail": "恒玄BES2710IBP芯片 4GB存储（国行版）"
+        },
+        "deviceSource": [],
+        "screenShape": "方形",
+        "screenResolution": {
+          "width": 390,
+          "height": 450
+        },
+        "physicalButtons": null
+      }
+    },
+    {
+      "sku_name": "月光白",
+      "model": "OWW266",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20261106/4978df6be4c836f3a2d1e302f84e68fa-2041384279.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    },
+    {
+      "sku_name": "仙踪绿",
+      "model": "OWW266",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20261106/4978df6be4c836f3a2d1e302f84e68fa-705873329.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    },
+    {
+      "sku_name": "星耀黑",
+      "model": "OWW266",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20261106/4978df6be4c836f3a2d1e302f84e68fa1062860215.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    },
+    {
+      "sku_name": "心愿橙",
+      "model": "OWW266",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20261106/4978df6be4c836f3a2d1e302f84e68fa1695829695.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    }
+  ]
+}

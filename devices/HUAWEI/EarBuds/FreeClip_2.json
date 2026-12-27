@@ -1,0 +1,76 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "HUAWEI FreeClip 2 耳夹耳机",
+    "en_US": "HUAWEI FreeClip 2"
+  },
+  "notice": {
+    "title": "产品定位",
+    "text": "2025年9月发布的耳夹式开放式耳机，采用创新双擎单元，支持高清空间音频、AI 键、同声传译与 IP57 防护；2026年推出潮玩拼色配色。"
+  },
+  "actions": [
+    {
+      "title": "华为官网产品页",
+      "description": "查看 HUAWEI FreeClip 2 耳夹耳机 官方详情。",
+      "href": "https://consumer.huawei.com/cn/headphones/freeclip2/"
+    }
+  ],
+  "sku": [
+    {
+      "sku_name": "潮玩拼色",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freeclip2/assets/261026/huawei-freeclip-2-color-play.png"
+      ]
+    },
+    {
+      "sku_name": "冰莓紫",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freeclip2/specs/purple.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "耳夹式（开放式）",
+        "driver": "创新双擎单元，直径约 φ10.8mm（开放式双振膜声学架构）",
+        "bluetooth": "Bluetooth 6.0；星闪 E2.0",
+        "anc": "不支持主动降噪（官方音频技术仅列通话降噪、音量自适应、多 EQ 音效）",
+        "battery": "连接稳定优先：聆听音乐单耳约 9h / 综合约 38h；声音质量优先：单耳约 8h / 综合约 33h；语音通话单耳约 6h / 综合约 25h",
+        "battery_capacity": "单耳 60mAh（最小） / 充电盒 537mAh（最小）",
+        "charging": "USB Type-C 有线（5V/1.5A）；充电盒支持无线充电最高 3W；仅充电盒有线约 50 分钟，耳机和充电盒约 60 分钟，无线约 150 分钟（仅充电盒）",
+        "codec": "SBC / AAC / L2HC",
+        "frequency_response": "20Hz–20kHz",
+        "ip_rating": "耳机 IP57 / 充电盒 IP54",
+        "weight": "单耳约 5.1g / 充电盒约 37.8g",
+        "mic": "支持通话降噪（官方称音量自适应；未列麦克风数量）",
+        "dual_device": "支持 蓝牙双设备连接；适配 HarmonyOS 3.0 及以上设备支持多设备连接",
+        "spatial_audio": "支持 高清空间音频（开放式空间声场增强，官方称头动跟踪时延降低 40%）",
+        "wireless_charging": "支持 充电盒无线充电，最高 3W",
+        "extra": "耳夹式开放不入耳，C 形桥 + 聆听球 + 舒适豆；支持多部位手势触控、舒适豆 AI 键、实时环境噪声检测并匹配音量（智感聆听）、离线查找/楼层定位/掉落提醒、充电盒近距离星闪精确查找、同声传译/面对面翻译、中英离线翻译、听力健康；无主动降噪。"
+      }
+    },
+    {
+      "sku_name": "丹宁蓝",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freeclip2/specs/blue.png"
+      ]
+    },
+    {
+      "sku_name": "玫瑰金",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freeclip2/specs/gold.png"
+      ]
+    },
+    {
+      "sku_name": "羽沙白",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freeclip2/specs/white.png"
+      ]
+    },
+    {
+      "sku_name": "摩登黑",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freeclip2/specs/black.png"
+      ]
+    }
+  ]
+}

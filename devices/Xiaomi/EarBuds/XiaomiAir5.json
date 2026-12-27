@@ -1,0 +1,34 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "Xiaomi Air 5",
+    "en_US": "Xiaomi Air 5"
+  },
+  "notice": {
+    "title": "参数来源说明",
+    "text": "该型号的官方商城接口未返回详细参数，以下规格来自对官方商品页的二次摘录（watchmono，2026-09-28），尚未获得官方原文确认，仅供参考。"
+  },
+  "sku": [
+    {
+      "sku_name": "Air 5",
+      "model": "M2610E1",
+      "images": [
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/06F3A95D82578C6086B40DB624C04A7C_1787214264910.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "codename": "P76S",
+        "type": "入耳式（二次来源，待复核）",
+        "driver": "11mm 钛振膜动圈 + 5.1mm 平面振膜高音双单元（二次来源）",
+        "bluetooth": "Bluetooth 5.4（二次来源）",
+        "anc": "最大 50dB 主动降噪（二次来源）",
+        "battery": "单耳约 9h / 配合充电盒约 35h（二次来源）",
+        "codec": "LHDC-V5 / AAC / SBC / MIHC（二次来源）",
+        "ip_rating": "IP54（二次来源）",
+        "weight": "单耳约 5.3g（二次来源）",
+        "extra": "2026-09 前后开售，569 元；双单元；50dB；LHDC-V5；4 种预设 + 自定义 EQ；Xiaomi Earbuds App；IP54；单耳 5.3g；以上参数均为二次来源摘录，待官方复核"
+      }
+    }
+  ]
+}

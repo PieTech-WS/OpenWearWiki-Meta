@@ -1,0 +1,27 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "OPPO Enco R5",
+    "en_US": "OPPO Enco R5"
+  },
+  "sku": [
+    {
+      "sku_name": "霜月白",
+      "model": "ETEG1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260520/0c20a76e862ac51561ac74922e5cc133-466478746.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "半入耳式真无线耳机",
+        "driver": "12.4mm 超大动圈",
+        "weight": "整机约 39.2g；整机尺寸约 49.04×49.29×24.06mm",
+        "ip_rating": "IP55",
+        "mic": "支持 AI 通话降噪",
+        "dual_device": "支持 双设备连接",
+        "extra": "低音增强；12.4mm 超大动圈；AI 通话降噪；双设备连接；IP55 防尘防水。官方尚未公布完整参数表（蓝牙版本、续航、充电等请勿引用第三方推测值）"
+      }
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "华为 AI 眼镜",
+    "en_US": "HUAWEI AI Glasses"
+  },
+  "notice": {
+    "title": "产品定位",
+    "text": "2026年4月发布的华为首款 AI 眼镜，配备 1200 万像素超广角摄像头与 64GB 存储，主打第一视角拍摄、直播、同声传译与小艺 AI 交互；提供钛丝半框光学镜、经典全框光学镜、经典全框太阳镜等款式。"
+  },
+  "actions": [
+    {
+      "title": "华为官网产品页",
+      "description": "查看 华为 AI 眼镜 官方详情。",
+      "href": "https://consumer.huawei.com/cn/audio/ai-glasses/"
+    }
+  ],
+  "sku": [
+    {
+      "sku_name": "钛丝半框光学镜（钛银灰 圆形）",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/audio/ai-glasses/specs/grey.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "camera": {
+          "specPreview": [
+            "1200 万像素超广角摄像头 ×1",
+            "64GB ROM"
+          ],
+          "detail": "1200 万像素超广角摄像头 ×1，照片最大 4096×3072 像素，视频最大 1920×1440@30fps（最大视频分辨率需 OTA 升级支持），支持电子防抖；内置 64GB ROM，不支持存储卡扩展。"
+        },
+        "sensors": {
+          "specPreview": [
+            "霍尔/环境光/接近光",
+            "电容传感器/加速度/陀螺仪"
+          ],
+          "detail": "配备霍尔、环境光、接近光、电容传感器、加速度计与陀螺仪。"
+        },
+        "bluetooth": {
+          "specPreview": [
+            "蓝牙 6.0",
+            "Wi‑Fi 6"
+          ],
+          "detail": "蓝牙 6.0，Wi‑Fi 6（2.4GHz/5GHz 分布式双频天线）；支持佩戴检测、蓝牙双设备及多设备连接（多设备连接需同账号 HarmonyOS 6.1 及以上的华为手机/平板/鸿蒙 PC）。"
+        },
+        "battery": {
+          "specPreview": [
+            "258mAh 典型容量",
+            "音乐 9h / 通话 8h"
+          ],
+          "detail": "锂离子聚合物电池：典型容量 258mAh，额定 252mAh；聆听音乐约 9h，语音通话约 8h，直播约 78 分钟（实验室条件）。"
+        },
+        "charging": {
+          "specPreview": [
+            "约 45 分钟充满"
+          ],
+          "detail": "支持 USB Type-C 充电绳的磁吸弹片充电，约 45 分钟充满（充电绳 USB‑C 接口，5V1A 及以上）。"
+        },
+        "ip_rating": {
+          "specPreview": [
+            "IP54"
+          ],
+          "detail": "IP54（官方称防溅水达 IPX4 级别）。"
+        },
+        "audio": {
+          "specPreview": [
+            "超澎湃水滴单元 ×2",
+            "通话智能降噪"
+          ],
+          "detail": "超澎湃水滴单元 ×2；通话智能降噪、AI 轻声交互。"
+        },
+        "extra": {
+          "specPreview": [
+            "第一视角拍摄",
+            "同声传译",
+            "直播"
+          ],
+          "detail": "华为首款 AI 眼镜：第一视角拍摄（官方称 0.7 秒快启）、AI 闪拍、暗光拍摄、小艺看世界/识图问答、同声传译（20 种语言与中文互译）、第一视角直播（部分第三方应用，需适配华为手机与系统版本）、AI 快捷键与拍摄键、照片视频自动导入手机、声纹支付/支付宝“看一下支付”等（具体适配以官方为准）。"
+        },
+        "frame": {
+          "specPreview": [
+            "钛丝半框光学镜",
+            "钛银灰 圆形"
+          ],
+          "detail": "钛丝半框光学镜（钛银灰 圆形）：52□20-151（镜框宽□中梁-镜腿，mm）。镜框 PA、镜片 PMMA、镜框线 β钛、镜腿 PA、铰链钛合金。"
+        },
+        "weight": {
+          "specPreview": [
+            "不含衬片 35.5g ±1g",
+            "带衬片 40.5g ±1g"
+          ],
+          "detail": "钛丝半框光学镜（钛银灰 圆形）：不带衬片 35.5g ±1g，带衬片 40.5g ±1g，带 500 度 1.67 镜片 47.3g ±1g。"
+        }
+      }
+    },
+    {
+      "sku_name": "经典全框光学镜（摩登黑 圆形）",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/audio/ai-glasses/specs/black.png"
+      ],
+      "specs": {
+        "camera": {
+          "specPreview": [
+            "1200 万像素超广角摄像头 ×1",
+            "64GB ROM"
+          ],
+          "detail": "1200 万像素超广角摄像头 ×1，照片最大 4096×3072 像素，视频最大 1920×1440@30fps（最大视频分辨率需 OTA 升级支持），支持电子防抖；内置 64GB ROM，不支持存储卡扩展。"
+        },
+        "sensors": {
+          "specPreview": [
+            "霍尔/环境光/接近光",
+            "电容传感器/加速度/陀螺仪"
+          ],
+          "detail": "配备霍尔、环境光、接近光、电容传感器、加速度计与陀螺仪。"
+        },
+        "bluetooth": {
+          "specPreview": [
+            "蓝牙 6.0",
+            "Wi‑Fi 6"
+          ],
+          "detail": "蓝牙 6.0，Wi‑Fi 6（2.4GHz/5GHz 分布式双频天线）；支持佩戴检测、蓝牙双设备及多设备连接（多设备连接需同账号 HarmonyOS 6.1 及以上的华为手机/平板/鸿蒙 PC）。"
+        },
+        "battery": {
+          "specPreview": [
+            "258mAh 典型容量",
+            "音乐 9h / 通话 8h"
+          ],
+          "detail": "锂离子聚合物电池：典型容量 258mAh，额定 252mAh；聆听音乐约 9h，语音通话约 8h，直播约 78 分钟（实验室条件）。"
+        },
+        "charging": {
+          "specPreview": [
+            "约 45 分钟充满"
+          ],
+          "detail": "支持 USB Type-C 充电绳的磁吸弹片充电，约 45 分钟充满（充电绳 USB‑C 接口，5V1A 及以上）。"
+        },
+        "ip_rating": {
+          "specPreview": [
+            "IP54"
+          ],
+          "detail": "IP54（官方称防溅水达 IPX4 级别）。"
+        },
+        "audio": {
+          "specPreview": [
+            "超澎湃水滴单元 ×2",
+            "通话智能降噪"
+          ],
+          "detail": "超澎湃水滴单元 ×2；通话智能降噪、AI 轻声交互。"
+        },
+        "extra": {
+          "specPreview": [
+            "第一视角拍摄",
+            "同声传译",
+            "直播"
+          ],
+          "detail": "华为首款 AI 眼镜：第一视角拍摄（官方称 0.7 秒快启）、AI 闪拍、暗光拍摄、小艺看世界/识图问答、同声传译（20 种语言与中文互译）、第一视角直播（部分第三方应用，需适配华为手机与系统版本）、AI 快捷键与拍摄键、照片视频自动导入手机、声纹支付/支付宝“看一下支付”等（具体适配以官方为准）。"
+        },
+        "frame": {
+          "specPreview": [
+            "经典全框光学镜",
+            "摩登黑 圆形"
+          ],
+          "detail": "经典全框光学镜（摩登黑 圆形）：54□19-151（mm）。镜框 PA、镜片 PMMA、镜腿 PA、铰链钛合金。"
+        },
+        "weight": {
+          "specPreview": [
+            "不含衬片 35.5g ±1g",
+            "带衬片 40.5g ±1g"
+          ],
+          "detail": "经典全框光学镜（摩登黑 圆形）：不带衬片 35.5g ±1g，带衬片 40.5g ±1g，带 500 度 1.67 镜片 48.3g ±1g。"
+        }
+      }
+    },
+    {
+      "sku_name": "经典全框太阳镜（流光银 圆形）",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/audio/ai-glasses/specs/silver.png"
+      ],
+      "specs": {
+        "camera": {
+          "specPreview": [
+            "1200 万像素超广角摄像头 ×1",
+            "64GB ROM"
+          ],
+          "detail": "1200 万像素超广角摄像头 ×1，照片最大 4096×3072 像素，视频最大 1920×1440@30fps（最大视频分辨率需 OTA 升级支持），支持电子防抖；内置 64GB ROM，不支持存储卡扩展。"
+        },
+        "sensors": {
+          "specPreview": [
+            "霍尔/环境光/接近光",
+            "电容传感器/加速度/陀螺仪"
+          ],
+          "detail": "配备霍尔、环境光、接近光、电容传感器、加速度计与陀螺仪。"
+        },
+        "bluetooth": {
+          "specPreview": [
+            "蓝牙 6.0",
+            "Wi‑Fi 6"
+          ],
+          "detail": "蓝牙 6.0，Wi‑Fi 6（2.4GHz/5GHz 分布式双频天线）；支持佩戴检测、蓝牙双设备及多设备连接（多设备连接需同账号 HarmonyOS 6.1 及以上的华为手机/平板/鸿蒙 PC）。"
+        },
+        "battery": {
+          "specPreview": [
+            "258mAh 典型容量",
+            "音乐 9h / 通话 8h"
+          ],
+          "detail": "锂离子聚合物电池：典型容量 258mAh，额定 252mAh；聆听音乐约 9h，语音通话约 8h，直播约 78 分钟（实验室条件）。"
+        },
+        "charging": {
+          "specPreview": [
+            "约 45 分钟充满"
+          ],
+          "detail": "支持 USB Type-C 充电绳的磁吸弹片充电，约 45 分钟充满（充电绳 USB‑C 接口，5V1A 及以上）。"
+        },
+        "ip_rating": {
+          "specPreview": [
+            "IP54"
+          ],
+          "detail": "IP54（官方称防溅水达 IPX4 级别）。"
+        },
+        "audio": {
+          "specPreview": [
+            "超澎湃水滴单元 ×2",
+            "通话智能降噪"
+          ],
+          "detail": "超澎湃水滴单元 ×2；通话智能降噪、AI 轻声交互。"
+        },
+        "extra": {
+          "specPreview": [
+            "第一视角拍摄",
+            "同声传译",
+            "直播"
+          ],
+          "detail": "华为首款 AI 眼镜：第一视角拍摄（官方称 0.7 秒快启）、AI 闪拍、暗光拍摄、小艺看世界/识图问答、同声传译（20 种语言与中文互译）、第一视角直播（部分第三方应用，需适配华为手机与系统版本）、AI 快捷键与拍摄键、照片视频自动导入手机、声纹支付/支付宝“看一下支付”等（具体适配以官方为准）。"
+        },
+        "frame": {
+          "specPreview": [
+            "经典全框太阳镜",
+            "流光银 圆形"
+          ],
+          "detail": "经典全框太阳镜（流光银 圆形）：54□19-151（mm）。镜框 PA、镜片 PA、镜腿 PA、铰链钛合金。"
+        },
+        "weight": {
+          "specPreview": [
+            "不含衬片 36g ±1g",
+            "带衬片 44g ±1g"
+          ],
+          "detail": "经典全框太阳镜（流光银 圆形）：不带衬片 36g ±1g，带衬片 44g ±1g。"
+        }
+      }
+    },
+    {
+      "sku_name": "钛丝半框光学镜（钛银灰 方形）",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/audio/ai-glasses/list/grey-square.png"
+      ],
+      "specs": {
+        "camera": {
+          "specPreview": [
+            "1200 万像素超广角摄像头 ×1",
+            "64GB ROM"
+          ],
+          "detail": "1200 万像素超广角摄像头 ×1，照片最大 4096×3072 像素，视频最大 1920×1440@30fps（最大视频分辨率需 OTA 升级支持），支持电子防抖；内置 64GB ROM，不支持存储卡扩展。"
+        },
+        "sensors": {
+          "specPreview": [
+            "霍尔/环境光/接近光",
+            "电容传感器/加速度/陀螺仪"
+          ],
+          "detail": "配备霍尔、环境光、接近光、电容传感器、加速度计与陀螺仪。"
+        },
+        "bluetooth": {
+          "specPreview": [
+            "蓝牙 6.0",
+            "Wi‑Fi 6"
+          ],
+          "detail": "蓝牙 6.0，Wi‑Fi 6（2.4GHz/5GHz 分布式双频天线）；支持佩戴检测、蓝牙双设备及多设备连接（多设备连接需同账号 HarmonyOS 6.1 及以上的华为手机/平板/鸿蒙 PC）。"
+        },
+        "battery": {
+          "specPreview": [
+            "258mAh 典型容量",
+            "音乐 9h / 通话 8h"
+          ],
+          "detail": "锂离子聚合物电池：典型容量 258mAh，额定 252mAh；聆听音乐约 9h，语音通话约 8h，直播约 78 分钟（实验室条件）。"
+        },
+        "charging": {
+          "specPreview": [
+            "约 45 分钟充满"
+          ],
+          "detail": "支持 USB Type-C 充电绳的磁吸弹片充电，约 45 分钟充满（充电绳 USB‑C 接口，5V1A 及以上）。"
+        },
+        "ip_rating": {
+          "specPreview": [
+            "IP54"
+          ],
+          "detail": "IP54（官方称防溅水达 IPX4 级别）。"
+        },
+        "audio": {
+          "specPreview": [
+            "超澎湃水滴单元 ×2",
+            "通话智能降噪"
+          ],
+          "detail": "超澎湃水滴单元 ×2；通话智能降噪、AI 轻声交互。"
+        },
+        "extra": {
+          "specPreview": [
+            "第一视角拍摄",
+            "同声传译",
+            "直播"
+          ],
+          "detail": "华为首款 AI 眼镜：第一视角拍摄（官方称 0.7 秒快启）、AI 闪拍、暗光拍摄、小艺看世界/识图问答、同声传译（20 种语言与中文互译）、第一视角直播（部分第三方应用，需适配华为手机与系统版本）、AI 快捷键与拍摄键、照片视频自动导入手机、声纹支付/支付宝“看一下支付”等（具体适配以官方为准）。"
+        },
+        "frame": {
+          "specPreview": [
+            "钛丝半框光学镜",
+            "钛银灰 方形"
+          ],
+          "detail": "钛丝半框光学镜（钛银灰 方形）：52□20-151（mm）。镜框 PA、镜片 PMMA、镜框线 β钛、镜腿 PA、铰链钛合金。"
+        },
+        "weight": {
+          "specPreview": [
+            "不含衬片 35.4g ±1g",
+            "带衬片 40.2g ±1g"
+          ],
+          "detail": "钛丝半框光学镜（钛银灰 方形）：不带衬片 35.4g ±1g，带衬片 40.2g ±1g，带 500 度 1.67 镜片 45.4g ±1g。"
+        }
+      }
+    }
+  ]
+}

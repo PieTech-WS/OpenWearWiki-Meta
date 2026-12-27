@@ -1,0 +1,64 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "HUAWEI FreeBuds 7",
+    "en_US": "HUAWEI FreeBuds 7"
+  },
+  "notice": {
+    "title": "产品定位",
+    "text": "2026年8月24日预售、9月7日开售的半入耳式悦彰耳机，支持半入耳主动降噪、4.6Mbps 无损传输、独立空间音频与 AI 智能体/智慧录音等智慧功能。"
+  },
+  "actions": [
+    {
+      "title": "华为官网产品页",
+      "description": "查看 HUAWEI FreeBuds 7 官方详情。",
+      "href": "https://consumer.huawei.com/cn/headphones/freebuds7/"
+    }
+  ],
+  "sku": [
+    {
+      "sku_name": "日光橙",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds7/specs/orange.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "半入耳式",
+        "driver": "定制高保真全频单元（官方规格页：高保真全频单元）",
+        "bluetooth": "Bluetooth 6.0；星闪 NearLink E2.0",
+        "anc": "支持 半入耳主动降噪（AI 感知降噪算法、智慧动态降噪）、通话降噪、透传、自适应音量、多 EQ",
+        "battery": "连接稳定优先：降噪关 单耳 8.5h / 综合 42h，降噪开 5.0h / 24h；声音质量优先：降噪关 7.0h / 33h，降噪开 4.5h / 21h",
+        "battery_capacity": "单耳 48mAh（单只最小） / 充电盒 460mAh（最小）",
+        "charging": "USB Type-C 有线（5V 0.5A 及以上）；充电盒支持无线充电；有线约 60 分钟（仅充电盒/耳机和充电盒），无线约 150 分钟（仅充电盒）",
+        "codec": "SBC / AAC / L2HC 3.0 / LDAC",
+        "frequency_response": "14Hz–48kHz",
+        "ip_rating": "耳机 IP55 / 充电盒不防尘抗水",
+        "weight": "单耳约 4.3g / 充电盒约 33g",
+        "mic": "四麦克风通话降噪（官方对比页）",
+        "dual_device": "支持 蓝牙双设备连接；适配 HarmonyOS 2.0/EMUI 10.0 及以上设备支持多设备连接",
+        "spatial_audio": "支持 独立空间音频与头部跟踪",
+        "wireless_charging": "支持 充电盒无线充电",
+        "extra": "4.6Mbps 母带级无损传输（96kHz/24bit，需适配设备与系统）、L2HC 3.0、LDAC、AI 智能体、智慧录音（通话/媒体/现场三模式）、录音转写/翻译/摘要、多语种翻译、离线中英互译、全民 K 歌 KTV 级混响、IP55。部分功能依赖适配机型与系统版本。"
+      }
+    },
+    {
+      "sku_name": "仲夏紫",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds7/specs/purple.png"
+      ]
+    },
+    {
+      "sku_name": "星空黑",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds7/specs/black.png"
+      ]
+    },
+    {
+      "sku_name": "月光白",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds7/specs/white.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "HUAWEI FreeClip 2 典藏版 耳夹耳机",
+    "en_US": "HUAWEI FreeClip 2 典藏版 耳夹耳机"
+  },
+  "notice": {
+    "title": "产品定位",
+    "text": "2026年6月发布的 FreeClip 2 典藏版耳夹耳机，采用“鎏光宝盒”造型充电盒，支持 AI 键交互与高清空间音频；2026年12月新增晨曦金配色。"
+  },
+  "actions": [
+    {
+      "title": "华为官网产品页",
+      "description": "查看 HUAWEI FreeClip 2 典藏版 耳夹耳机 官方详情。",
+      "href": "https://consumer.huawei.com/cn/headphones/freeclip2-diancangban/"
+    }
+  ],
+  "sku": [
+    {
+      "sku_name": "星海蓝",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freeclip2-diancangban/specs/blue.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "耳夹式（开放式）",
+        "driver": "创新双擎单元，直径约 φ10.8mm（开放式双振膜声学架构）",
+        "bluetooth": "Bluetooth 6.0",
+        "anc": "不支持主动降噪（官方音频技术仅列通话降噪、音量自适应、多 EQ 音效）",
+        "battery": "连接稳定优先：聆听音乐单耳约 9h / 综合约 38h；声音质量优先：单耳约 8h / 综合约 33h；语音通话单耳约 6h / 综合约 25h",
+        "battery_capacity": "单耳 60mAh（最小） / 充电盒 537mAh（最小）",
+        "charging": "USB Type-C 有线（5V/1.5A）；充电盒支持无线充电最高 3W；仅充电盒有线约 50 分钟，耳机和充电盒约 60 分钟，无线约 150 分钟（仅充电盒）",
+        "codec": "SBC / AAC / L2HC",
+        "frequency_response": "20Hz–20kHz",
+        "ip_rating": "耳机 IP57 / 充电盒 IP54",
+        "weight": "单耳约 5.1g / 充电盒约 39.4g",
+        "mic": "支持通话降噪（官方未列麦克风数量）",
+        "dual_device": "支持 蓝牙双设备连接；适配 HarmonyOS 3.0 及以上设备支持多设备连接",
+        "spatial_audio": "支持 高清空间音频（开放式空间声场增强）",
+        "wireless_charging": "支持 充电盒无线充电，最高 3W",
+        "charging_case": "“鎏光宝盒”造型充电盒，约 37.4×48.6×48.9mm，重约 39.4g",
+        "extra": "典藏版专属“鎏光宝盒”充电盒；C 形桥 + 聆听球 + 舒适豆；AI 键（默认关闭，可在华为智慧音频 app 设置为唤醒智能体/随口记）、多部位手势触控、同声传译/面对面翻译、中英离线翻译、星闪精确查找、离线查找/楼层定位、掉落提醒、听力健康；无主动降噪。"
+      }
+    },
+    {
+      "sku_name": "珠光银",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freeclip2-diancangban/specs/silver.png"
+      ]
+    },
+    {
+      "sku_name": "晨曦金",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/plp/audio-new/261224/specs-rose-gold.jpg"
+      ]
+    }
+  ]
+}

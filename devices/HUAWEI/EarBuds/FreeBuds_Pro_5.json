@@ -1,0 +1,63 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "HUAWEI FreeBuds Pro 5",
+    "en_US": "HUAWEI FreeBuds Pro 5"
+  },
+  "notice": {
+    "title": "产品定位",
+    "text": "2025年11月发布的旗舰入耳式真无线耳机（悦彰耳机），业界首款支持星闪音频（星闪 E2.0）的无线耳机，主打 4.6Mbps 母带级无损传输、双擎 AI 感知降噪与 AI 录音转写。"
+  },
+  "actions": [
+    {
+      "title": "华为官网产品页",
+      "description": "查看 HUAWEI FreeBuds Pro 5 官方详情。",
+      "href": "https://consumer.huawei.com/cn/headphones/freebuds-pro-5/"
+    }
+  ],
+  "sku": [
+    {
+      "sku_name": "大地金",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds-pro-5/specs/gold.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "入耳式",
+        "driver": "超线性双磁路低音单元 + 超薄微平板高音单元",
+        "bluetooth": "Bluetooth 6.0；星闪 E2.0",
+        "anc": "支持 双擎 AI 感知降噪：双单元双路主动降噪 + MIMO AI 感知模型；支持智慧动态降噪、通透、透传人声、智慧动态透传、AI 免摘对话、自适应音量",
+        "battery": "声音质量优先：降噪关 单耳 8h / 综合 33h，降噪开 5h / 22h；连接稳定优先：降噪关 9h / 38h，降噪开 6h / 25h",
+        "battery_capacity": "单耳 60mAh（额定） / 充电盒 537mAh（额定）",
+        "charging": "USB Type-C 有线（5V 0.5A 及以上）；充电盒无线充电最高 5W；有线约 60 分钟（仅充电盒/耳机和充电盒），无线约 150 分钟（仅充电盒）",
+        "codec": "SBC / AAC / L2HC / LDAC",
+        "ip_rating": "耳机 IP57 / 充电盒 IP54",
+        "weight": "单耳约 5.5g / 充电盒约 43g（大地金、雪域白、冰霜银）；穹宇蓝充电盒约 46g",
+        "mic": "四麦克风通话降噪（AI 通话降噪算法）",
+        "dual_device": "支持 蓝牙双设备连接；HarmonyOS 3.0 及以上华为设备支持多设备连接",
+        "spatial_audio": "支持 独立空间音频（耳机独立算力）与头部追踪",
+        "wireless_charging": "支持 充电盒无线充电，最高 5W",
+        "extra": "4.6Mbps 母带级无损传输（需适配设备与系统）、星闪 E2.0、L2HC/LDAC、AI 录音转写（官方称最长 200 分钟，配合 HarmonyOS 6 手机可实时转写、区分发言人、生成摘要）、录音文件星闪回传、双单元双路主动降噪、AI 免摘对话、听力保护（耳内/环境音量监测）、按捏/滑动/敲击操作、耳机 IP57。部分功能依赖适配机型与系统版本。"
+      }
+    },
+    {
+      "sku_name": "雪域白",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds-pro-5/specs/white.png"
+      ]
+    },
+    {
+      "sku_name": "冰霜银",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds-pro-5/specs/silver.png"
+      ]
+    },
+    {
+      "sku_name": "穹宇蓝",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds-pro-5/specs/blue.png"
+      ]
+    }
+  ]
+}

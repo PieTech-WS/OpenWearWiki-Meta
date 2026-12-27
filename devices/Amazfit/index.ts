@@ -1,3 +1,6 @@
+import earBudsIndex from './EarBuds/index'
+import helioIndex from './Helio/index'
+
 export default [
   {
     text: 'Balance 系列',
@@ -26,6 +29,7 @@ export default [
     text: 'T-Rex 系列',
     collapsed: true,
     items: [
+      { text: 'Amazfit T-Rex Dual Solar', link: '/ProductWiki/devices/Amazfit/T-Rex/amazfit_t_rex_dual_solar' },
       { text: 'Amazfit T-Rex Ultra 2', link: '/ProductWiki/devices/Amazfit/T-Rex/amazfit_t_rex_ultra_2' },
       { text: 'Amazfit T-Rex 3 Pro (48mm)', link: '/ProductWiki/devices/Amazfit/T-Rex/amazfit_t_rex_3_pro_48mm' },
       { text: 'Amazfit T-Rex 3 Pro (44mm)', link: '/ProductWiki/devices/Amazfit/T-Rex/amazfit_t_rex_3_pro_44mm' },
@@ -88,5 +92,15 @@ export default [
     items: [
       { text: 'Amazfit Band 7', link: '/ProductWiki/devices/Amazfit/Band/amazfit_band_7' }
     ]
+  },
+  {
+    text: 'Helio 系列',
+    collapsed: true,
+    items: helioIndex
+  },
+  {
+    text: '耳机',
+    collapsed: true,
+    items: earBudsIndex
   }
 ]

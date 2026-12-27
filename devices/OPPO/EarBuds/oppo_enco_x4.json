@@ -1,0 +1,53 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "OPPO Enco X4",
+    "en_US": "OPPO Enco X4"
+  },
+  "sku": [
+    {
+      "sku_name": "柔白",
+      "model": "ETEM1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260913/1b560144eba2a42247f0073834b0850d1444744422.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "入耳式真无线降噪耳机",
+        "driver": "第四代同轴双单元：11mm 低音单元 + 6mm 高音单元，双 DAC 分频驱动",
+        "bluetooth": "Bluetooth 6.1",
+        "anc": "支持 自适应智能降噪（深度/中度/轻度/通透/自适应模式）",
+        "battery": "单耳 13h / 综合续航 53h；充电 10 分钟可听 4.5 小时",
+        "battery_capacity": "耳机 65mAh / 充电盒 576mAh",
+        "charging": "USB Type-C 有线充电，支持 Qi 无线充电；耳机约 55 分钟充满，充电盒有线约 65 分钟充满、无线约 2.5 小时",
+        "codec": "AAC / SBC / LHDC / LC3（LHDC Lossless 最高 2.3Mbps，支持 48kHz/24bit）",
+        "frequency_response": "10Hz-40kHz",
+        "ip_rating": "IP55",
+        "weight": "单耳约 5.6g（±0.3g）/ 整机约 50.9g（±2g）",
+        "mic": "四麦 AI 通话降噪（3 硅麦克风 + 1 VPU 骨传导语音拾取麦克风）",
+        "dual_device": "支持 双设备连接（Android / iOS）",
+        "spatial_audio": "支持 全场景空间音频",
+        "charging_case": "支持 USB Type-C 与 Qi 无线充电",
+        "wireless_charging": "支持",
+        "extra": "6nm 降噪芯片；发泡硅胶耳帽；AI 实时翻译（24 种常用语言，无需手机中转）；头部操控；立体声录音；快捷语音指令；触控与滑动手势；全链路无损音频（需搭配 Find X10 系列等支持机型）"
+      }
+    },
+    {
+      "sku_name": "钛灰",
+      "model": "ETEM1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260913/9d7ad3b3a1915e895978fe7f0ed0b791373965658.png"
+      ],
+      "setAsNormalSKU": false
+    },
+    {
+      "sku_name": "粉金",
+      "model": "ETEM1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260913/e2fc01f44c16a96541be0d79bc546304-887372061.png"
+      ],
+      "setAsNormalSKU": false
+    }
+  ]
+}

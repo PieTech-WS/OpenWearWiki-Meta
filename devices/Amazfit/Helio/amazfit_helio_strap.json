@@ -1,0 +1,86 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "model": "Amazfit Helio Strap",
+  "name": {
+    "zh_CN": "Amazfit Helio Strap",
+    "en_US": "Amazfit Helio Strap"
+  },
+  "notice": {
+    "title": "无屏运动健康追踪器",
+    "text": "Helio Strap 20g 无屏设计 典型续航约10天"
+  },
+  "sku": [{
+      "sku_name": "标准版",
+      "model": "Helio Strap",
+      "images": [
+        "../Res/HEILO_STRAP.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "display": {
+          "specPreview": [
+            "无屏幕"
+          ],
+          "detail": "无屏幕设计；通过 Zepp App 查看心率、睡眠与恢复数据"
+        },
+        "battery": {
+          "specPreview": [
+            "约10天续航",
+            "磁吸充电"
+          ],
+          "detail": "232mAh（额定）；典型使用最长约10天；磁吸充电，约2小时充满"
+        },
+        "waterproof": {
+          "specPreview": [
+            "5ATM"
+          ],
+          "detail": "5ATM防水（适合日常、淋浴及浅水游泳，不适用于潜水）"
+        },
+        "connectivity": {
+          "specPreview": [
+            "蓝牙 5.2 BLE"
+          ],
+          "detail": "Bluetooth 5.2，BLE"
+        },
+        "health": {
+          "specPreview": [
+            "心率",
+            "血氧",
+            "睡眠",
+            "压力",
+            "BioCharge"
+          ],
+          "detail": "BioTracker 6.0 PPG 连续心率；血氧、压力、睡眠及 BioCharge 身体能量评分"
+        },
+        "sensors": {
+          "specPreview": [
+            "BioTracker 6.0 PPG",
+            "加速度",
+            "陀螺仪",
+            "温度"
+          ],
+          "detail": "BioTracker 6.0 PPG（5PD+2LED）、加速度传感器、陀螺仪、温度传感器"
+        },
+        "sports": {
+          "specPreview": [
+            "27种运动模式"
+          ],
+          "detail": "27种运动模式，含力量训练与 HYROX Race Mode"
+        },
+        "body": {
+          "specPreview": [
+            "尼龙表带",
+            "约20g"
+          ],
+          "detail": "约20g；表带材质尼龙；腕围约145–205mm"
+        },
+        "compatibility": [
+          "Android 7.0+",
+          "iOS 15.0+"
+        ],
+        "extra": "无屏幕；支持5种运动智能识别；HYROX 比赛模式；可与 Amazfit 手表及 Helio Ring 配合使用；无额外订阅"
+      }
+    }
+  ]
+}

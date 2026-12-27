@@ -1,0 +1,36 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "Amazfit Up",
+    "en_US": "Amazfit Up Open-Ear Earbuds"
+  },
+  "sku": [
+    {
+      "sku_name": "标准版（黑色）",
+      "model": "A2427",
+      "images": [
+        "../Res/AmazfitUp.png",
+        "../Res/earbuds.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "开放式（Open-Ear，不入耳）",
+        "bluetooth": "Bluetooth 5.3",
+        "anc": "不支持主动降噪；AI 通话降噪",
+        "battery": "耳机单次最长约6小时；配合充电盒综合约24小时（6小时 + 18小时）",
+        "battery_capacity": "耳机 50mAh / 充电盒 440mAh",
+        "charging": "USB-C 充电盒",
+        "codec": "SBC / AAC",
+        "ip_rating": "IPX4（耳机）",
+        "weight": "单耳约5g / 充电盒约33g",
+        "dimensions": "单耳 29.4×24.6×27.4mm",
+        "mic": "AI 通话降噪，可过滤风噪与环境噪声",
+        "dual_device": "支持双设备连接/切换",
+        "charging_case": "USB-C 充电盒，额外提供约18小时续航，约33g",
+        "compatibility": "Android 7.0+ / iOS 14.0+",
+        "extra": "开放式不入耳设计；触控操作；支持语音助手（Amazfit 手表 Zepp Flow 或手机自带助手）；可与 Amazfit 手表配合；官方商品 SKU：W2427GL1N（Black）"
+      }
+    }
+  ]
+}

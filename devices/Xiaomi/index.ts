@@ -1,8 +1,14 @@
+import earBudsIndex from './EarBuds/index'
+import xiaomiTagIndex from './Xiaomi Tag/index'
+
 export default [
     {
         text: '手表',
         collapsed: true,
         items: [{
+            text: 'Xiaomi Watch 6',
+            link: '/ProductWiki/devices/Xiaomi/Watch/XiaomiWatch6'
+        }, {
             text: 'Xiaomi Watch 5',
             link: '/ProductWiki/devices/Xiaomi/Watch/XiaomiWatch5'
                 }, {
@@ -98,6 +104,16 @@ export default [
             text: 'Mi Band 1',
             link: '/ProductWiki/devices/Xiaomi/Band/MiBand1'
         }]
+    },
+    {
+        text: '耳机',
+        collapsed: true,
+        items: earBudsIndex
+    },
+    {
+        text: 'Xiaomi Tag',
+        collapsed: true,
+        items: xiaomiTagIndex
     },
     {
         text: '其他说明',

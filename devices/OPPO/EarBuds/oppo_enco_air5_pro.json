@@ -1,0 +1,43 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "OPPO Enco Air5 Pro",
+    "en_US": "OPPO Enco Air5 Pro"
+  },
+  "sku": [
+    {
+      "sku_name": "月珀白",
+      "model": "ETEL1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260213/6f271af14e9b724469d688f84c1154b1-2034035851.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "入耳式真无线降噪耳机",
+        "driver": "12mm 动圈单元",
+        "bluetooth": "Bluetooth 6.0",
+        "anc": "支持 55dB 深度降噪；个性化降噪",
+        "battery": "AAC 降噪关单耳 13h / 综合 54h；降噪开单耳 7h / 综合 29h",
+        "battery_capacity": "耳机 62mAh / 充电盒 530mAh",
+        "charging": "USB Type-C；耳机约 60 分钟充满，耳机+充电盒约 90 分钟充满；充电盒输入 5V 1.5A",
+        "codec": "LHDC 5.0 / AAC / SBC",
+        "frequency_response": "20Hz-40kHz",
+        "ip_rating": "IP55",
+        "weight": "单耳约 4.4g（±0.2g）/ 整机约 43g（±1g）；充电盒 63.37×50.03×24.74mm",
+        "mic": "三麦 AI 通话降噪，最高 25km/h 抗风噪",
+        "dual_device": "支持 双设备连接",
+        "spatial_audio": "支持 360° 沉浸式空间音频",
+        "extra": "AI 翻译；滑动调节音量；LHDC 5.0；55dB 深度降噪；个性化降噪曲线；三麦 AI 通话"
+      }
+    },
+    {
+      "sku_name": "雾夜黑",
+      "model": "ETEL1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260213/96214e8efe2e59715819b0b58bb405451626978790.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "华为超新星手表 X1 Pro",
+    "en_US": "华为超新星手表 X1 Pro"
+  },
+  "notice": {
+    "title": "产品定位",
+    "text": "2026年5月发布的“超新星”系列高配儿童手表，首搭 HarmonyOS 6.1；在 X1 基础上将存储提升至 2GB+64GB、增加 NFC，并采用硬胶表带。"
+  },
+  "actions": [
+    {
+      "title": "华为官网产品页",
+      "description": "查看 华为超新星手表 X1 Pro 官方详情。",
+      "href": "https://consumer.huawei.com/cn/wearables/watch-kids-x1-pro/"
+    }
+  ],
+  "sku": [
+    {
+      "sku_name": "幻夜黑",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-kids-x1-pro/specs/black.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "os": {
+          "specPreview": [
+            "HarmonyOS 6.1"
+          ],
+          "detail": "首搭 HarmonyOS 6.1（华为终端鸿蒙智能设备操作系统软件 V6.0）；支持与小天才等品牌儿童手表跨品牌加好友。"
+        },
+        "display": {
+          "specPreview": [
+            "1.82 英寸 AMOLED",
+            "480×408"
+          ],
+          "detail": "1.82 英寸 AMOLED 触摸屏，分辨率 480×408。"
+        },
+        "size": {
+          "specPreview": [
+            "47.4×41.1×13.4mm",
+            "72g（含表带）"
+          ],
+          "detail": "47.4 × 41.1 × 13.4 mm；72 g（含表带）；适用腕围 120–190mm。"
+        },
+        "battery": {
+          "specPreview": [
+            "常规使用约 1 天"
+          ],
+          "detail": "官方规格页：常规使用约 1 天；Pogo PIN 有线充电，5V 2A。官方未公布电池容量。"
+        },
+        "material": {
+          "specPreview": [
+            "塑胶表壳",
+            "硬胶表带"
+          ],
+          "detail": "塑胶表壳；幻夜黑/梦幻紫搭配硬胶表带。"
+        },
+        "waterproof": {
+          "specPreview": [
+            "2ATM",
+            "IP68",
+            "IP69"
+          ],
+          "detail": "支持 2ATM、IP68/IP69 防护，可用于游泳池或海滨游泳等浅水域活动；不适用于热水淋浴、温泉、桑拿及潜水。"
+        },
+        "sensor": {
+          "specPreview": [
+            "气压/陀螺仪/加速度",
+            "光学心率",
+            "地磁/霍尔"
+          ],
+          "detail": "配备气压、陀螺仪、加速度、光学心率、地磁与霍尔效应传感器。"
+        },
+        "camera": {
+          "specPreview": [
+            "500 万 + 1300 万像素双摄"
+          ],
+          "detail": "配备 500 万像素 + 1300 万像素双摄像头（官方规格页未分别标注前后摄）。"
+        },
+        "storage": {
+          "specPreview": [
+            "2GB RAM + 64GB ROM"
+          ],
+          "detail": "2GB RAM + 64GB ROM；系统及预装软件会占用部分空间，实际可用容量小于标称值。"
+        },
+        "connectivity": {
+          "specPreview": [
+            "蜂窝网络",
+            "WLAN",
+            "蓝牙",
+            "GNSS",
+            "星闪",
+            "NFC"
+          ],
+          "detail": "支持 WLAN、蓝牙、GNSS、星闪、NFC 与蜂窝网络（FDD-LTE/TDD-LTE/WCDMA/GSM 多频段），配备扬声器与麦克风。"
+        }
+      }
+    },
+    {
+      "sku_name": "梦幻紫",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-kids-x1-pro/specs/purple.png"
+      ]
+    }
+  ]
+}

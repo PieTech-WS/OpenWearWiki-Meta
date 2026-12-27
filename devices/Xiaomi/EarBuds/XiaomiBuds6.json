@@ -1,0 +1,39 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "Xiaomi Buds 6",
+    "en_US": "Xiaomi Buds 6"
+  },
+  "sku": [
+    {
+      "sku_name": "Buds 6",
+      "model": "M2540E1",
+      "images": [
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/6BAE45B83F1B8F086205A571814B73C7_1776679605759.png",
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/4E4502EC8840F1A988F5CD4C3CC0CA2F_1776679612149.png",
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/D57C3528FE5A992E7A022BDA2BDB3A36_1776679618857.png",
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/735DE8B9DD02F5B66F6492DAA37AE8E8_1776679625741.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "codename": "P75",
+        "type": "半入耳式",
+        "driver": "11mm 三磁镀金动圈",
+        "bluetooth": "Bluetooth 5.4",
+        "anc": "支持 主动降噪（多档可调，自适应）",
+        "battery": "单耳 6h / 综合续航 35h（降噪关）；降噪开 3.5h / 20h",
+        "battery_capacity": "耳机 35mAh / 充电盒 475mAh",
+        "charging": "Type-C；不支持充电盒无线充电；约 60 分钟充满；充电 10 分钟可听歌约 2.5 小时",
+        "codec": "AAC / SBC / aptX Lossless / aptX Adaptive / LC3",
+        "frequency_response": "16Hz-40kHz",
+        "ip_rating": "IP54（仅耳机）",
+        "weight": "单耳约 4.4g / 整机约 43.4g",
+        "mic": "三麦 AI 通话降噪；官方称 95dB 环境噪音通话降噪；最高 12m/s 抗风噪",
+        "dual_device": "支持 双设备连接",
+        "spatial_audio": "支持 独立空间音频（360° 头部追踪）",
+        "extra": "哈曼 AudioEFX 联合调音、Hi-Res Audio、aptX Lossless、耳机独立录音 2.0、AI 字幕翻译、遥控拍照、查找设备（Apple Find My / Google Find Hub）、音频共享、滑动调节音量、支持小米澎湃智联"
+      }
+    }
+  ]
+}

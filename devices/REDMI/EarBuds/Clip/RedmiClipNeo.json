@@ -1,0 +1,49 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "REDMI Clip Neo",
+    "en_US": "REDMI Clip Neo"
+  },
+  "sku": [
+    {
+      "sku_name": "REDMI Clip Neo",
+      "model": "M2623E1",
+      "images": [
+        "resource/redmi_clip_neo零度黑.png",
+        "resource/redmi_clip_neo珍珠白.png",
+        "resource/redmi_clip_neo浅野绿.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "codename": "redmi.clip.neo",
+        "type": "耳夹式（开放式）",
+        "driver": "12mm 双磁动圈（双 N52 钕磁铁，类金刚石镀膜）",
+        "bluetooth": "Bluetooth 5.4",
+        "anc": "不支持（开放式；双麦定向防漏音 + AI 通话降噪）",
+        "battery": "单耳 7h / 综合续航 32h",
+        "battery_capacity": "耳机 46mAh 典型（最小 43mAh）/ 充电盒 520mAh 典型（最小 510mAh）",
+        "charging": "Type-C；充电 10 分钟可听歌 2 小时",
+        "codec": "SBC / AAC",
+        "frequency_response": "20Hz-20kHz",
+        "ip_rating": "IP54",
+        "weight": "单耳 5.3g / 整机约 45g",
+        "call_noise_cancellation": "双麦克风定向防漏音 + 动态 AI 通话降噪",
+        "dual_device": "支持",
+        "charging_case": "立式充电盒，云隙灯效 2.0",
+        "extra": "不区分左右耳；佩戴检测（摘下暂停/戴上续播）；0.6mm 高弹记忆钛丝 C 桥（25000 次弯折测试）；3.4mm 夹持间距；低音增强算法；4 组 EQ + 10 段自定义 EQ；多功能实体按键；一键唤醒超级小爱 / 兼容 Siri；听力健康监测；智能查找；小米澎湃智联；兼容苹果手机生态"
+      }
+    },
+    {
+      "sku_name": "REDMI Clip Neo × CryingCenter 联名礼盒",
+      "model": "M2623E1",
+      "images": [
+        "resource/redmi_clip_neo联名款.png"
+      ],
+      "setAsNormalSKU": false,
+      "specs": {
+        "extra": "REDMI × CryingCenter（哭喊中心）联名限定礼盒：零度黑 Clip Neo 耳机、潮流耳机包、潮流贴纸、定制礼盒；耳机硬件规格与标准版一致"
+      }
+    }
+  ]
+}

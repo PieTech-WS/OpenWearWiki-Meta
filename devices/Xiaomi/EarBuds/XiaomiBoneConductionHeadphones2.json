@@ -1,0 +1,35 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "Xiaomi 骨传导耳机 2",
+    "en_US": "Xiaomi Bone Conduction Headphones 2"
+  },
+  "sku": [
+    {
+      "sku_name": "骨传导耳机 2",
+      "model": "M2447E1",
+      "images": [
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/A673AD746F93F0D420D9DC404EFFF8D5_1770083455413.png",
+        "https://cdn.cnbj1.fds.api.mi-img.com/nr-pub/202507172129_a91a8badc75f8217e737dacf438b3ea2.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "codename": "O73",
+        "type": "骨传导耳机",
+        "driver": "2514 跑道型骨传导振动单元",
+        "bluetooth": "Bluetooth 5.3",
+        "anc": "不支持",
+        "battery": "约 12h（蓝牙播放）/ 约 6h（本地播放）",
+        "charging": "磁吸充电；约 60 分钟充满；充电 10 分钟可蓝牙听歌 3 小时",
+        "codec": "SBC",
+        "ip_rating": "IP68（水下 5 米约 2 小时）",
+        "weight": "约 33.5g",
+        "storage": "32GB 内置存储",
+        "mic": "双麦 ENC 通话降噪",
+        "dual_device": "支持",
+        "extra": "支持独立音乐播放与蓝牙/本地一键切换、游泳模式（颂拓游泳算法，支持配速/距离等游泳数据监测）、IP68 防水、钛合金骨架 + 亲肤硅胶、快充、物理按键"
+      }
+    }
+  ]
+}

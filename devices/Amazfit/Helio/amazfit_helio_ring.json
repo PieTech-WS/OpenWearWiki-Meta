@@ -1,0 +1,82 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "model": "Amazfit Helio Ring",
+  "name": {
+    "zh_CN": "Amazfit Helio Ring",
+    "en_US": "Amazfit Helio Ring"
+  },
+  "notice": {
+    "title": "智能戒指",
+    "text": "Helio Ring 钛合金外圈 10ATM 睡眠与恢复监测"
+  },
+  "sku": [
+    {
+      "sku_name": "标准版",
+      "model": "Helio Ring",
+      "images": [
+        "../Res/amazfit-helio-ring.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "display": {
+          "specPreview": [
+            "无屏幕"
+          ],
+          "detail": "无屏幕智能戒指；配合 Zepp App 使用"
+        },
+        "battery": {
+          "specPreview": [
+            "约4天续航",
+            "无线充电"
+          ],
+          "detail": "典型使用最长约4天；无线充电约1小时40分；12号电池容量20.5mAh"
+        },
+        "waterproof": {
+          "specPreview": [
+            "10ATM"
+          ],
+          "detail": "10ATM防水（100米静水压）"
+        },
+        "connectivity": {
+          "specPreview": [
+            "BLE"
+          ],
+          "detail": "BLE（Bluetooth Low Energy）"
+        },
+        "health": {
+          "specPreview": [
+            "心率",
+            "血氧",
+            "压力",
+            "睡眠",
+            "体温"
+          ],
+          "detail": "BioTracker PPG；心率、血氧、压力（EDA）、皮肤温度、睡眠阶段/HRV、Readiness 恢复评分"
+        },
+        "sensors": {
+          "specPreview": [
+            "BioTracker PPG",
+            "皮肤温度",
+            "EDA",
+            "加速度",
+            "陀螺仪"
+          ],
+          "detail": "BioTracker PPG（1双色LED+2PD）、温度传感器、EDA传感器、3轴加速度计、3轴陀螺仪"
+        },
+        "body": {
+          "specPreview": [
+            "钛合金外圈",
+            "树脂内圈"
+          ],
+          "detail": "外圈钛合金/内圈树脂；8/10/12号；重量约3.65g（8号）/3.75g（10号）/3.82g（12号）；宽约8mm"
+        },
+        "compatibility": [
+          "Android 7.0+",
+          "iOS 14.0+"
+        ],
+        "extra": "无屏幕戒指形态；主打睡眠、恢复（Readiness）与日常健康监测；颜色 Titanium；使用 Zepp App"
+      }
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "model": "OWW261",
+  "name": {
+    "zh_CN": "OPPO Watch X3",
+    "en_US": "OPPO Watch X3"
+  },
+  "notice": {
+    "title": "全钛旗舰智能手表",
+    "text": "Watch X3 全钛金属表壳 骁龙W5 eSIM 无感高血压风险评估"
+  },
+  "releaseDate": "2026-03",
+  "sku": [
+    {
+      "sku_name": "无限钛",
+      "model": "OWW261",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260309/b46ffb339aabe0e3f90dd9944483d1701278281514.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "os": {
+          "ref": "oppo/coloros_watch",
+          "display": [
+            "ColorOS Watch 16"
+          ]
+        },
+        "display": {
+          "specPreview": [
+            "1.5\" LTPO OLED",
+            "466×466",
+            "3000尼特峰值"
+          ],
+          "detail": "1.5英寸LTPO OLED柔性屏 466×466 310PPI 2D蓝宝石水晶表镜 典型最高亮度600尼特 典型峰值1500尼特 运动峰值3000尼特"
+        },
+        "battery": {
+          "specPreview": [
+            "646mAh",
+            "智能模式最长5天"
+          ],
+          "detail": "646mAh 硅碳电池（典型值） 智能模式标准使用最长5天 重度使用最长3天 轻智能模式最长16天 充满约75分钟 充电10分钟够用24小时"
+        },
+        "waterproof": {
+          "specPreview": [
+            "5ATM",
+            "IP68/IP69"
+          ],
+          "detail": "5ATM防水 IP68/IP69防尘防水"
+        },
+        "connectivity": {
+          "specPreview": [
+            "蓝牙5.2",
+            "双频Wi-Fi",
+            "双频GPS",
+            "NFC",
+            "eSIM"
+          ],
+          "detail": "蓝牙5.2 Wi-Fi 2.4G/5G 双频L1+L5定位（北斗/GPS/Galileo/GLONASS/QZSS） NFC eSIM独立通话"
+        },
+        "health": {
+          "specPreview": [
+            "ECG心电",
+            "无感高血压风险评估",
+            "心率",
+            "血氧",
+            "腕温"
+          ],
+          "detail": "ECG心电监测 无感高血压风险评估 心率 血氧 腕温监测 睡眠"
+        },
+        "sensors": {
+          "specPreview": [
+            "ECG",
+            "光学心率",
+            "光学血氧",
+            "腕温",
+            "气压"
+          ],
+          "detail": "加速度传感器 陀螺仪 光学心率传感器 光学脉搏血氧传感器 ECG传感器 腕温传感器 地磁传感器 环境光传感器 气压传感器"
+        },
+        "sports": {
+          "specPreview": [
+            "100+运动模式",
+            "AI运动教练"
+          ],
+          "detail": "100+运动模式 AI运动教练 可评估近期身体状态并推荐运动时长与强度"
+        },
+        "body": {
+          "specPreview": [
+            "TC4钛合金",
+            "蓝宝石水晶",
+            "约43g"
+          ],
+          "detail": "TC4钛合金表壳 蓝宝石水晶表镜 47.4×47.4×11.0mm 约43g（不含表带） 约70g（含表带） 十二边形设计 竹节表带"
+        },
+        "esim": {
+          "specPreview": [
+            "支持"
+          ],
+          "detail": "标配eSIM 支持独立号码或一号双终端 支持独立微信手表版"
+        },
+        "healthFeatures": {
+          "detail": "无感高血压风险评估 将医生建议提炼为健康黄金六要素 并拆解为每日小目标"
+        },
+        "ai": {
+          "detail": "AI运动教练"
+        },
+        "performance": {
+          "specPreview": [
+            "高通骁龙 W5",
+            "2GB+32GB"
+          ],
+          "detail": "高通骁龙 W5 芯片 2GB内存 32GB存储"
+        },
+        "deviceSource": [],
+        "screenShape": "圆形",
+        "screenResolution": {
+          "width": 466,
+          "height": 466
+        },
+        "physicalButtons": null
+      }
+    },
+    {
+      "sku_name": "引力黑",
+      "model": "OWW261",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260309/f5f6ee121d5b11a08f901dce8399389d-742564585.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    },
+    {
+      "sku_name": "寰宇星橙",
+      "model": "OWW261",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260309/a50a675c21dd437b4436159ee1d5d120-1634119678.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    },
+    {
+      "sku_name": "寰月钛",
+      "model": "OWW261",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260911/f5f6ee121d5b11a08f901dce8399389d1636918077.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    }
+  ]
+}

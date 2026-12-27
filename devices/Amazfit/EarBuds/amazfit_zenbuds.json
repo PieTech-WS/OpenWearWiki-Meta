@@ -1,0 +1,35 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "Amazfit ZenBuds",
+    "en_US": "Amazfit ZenBuds"
+  },
+  "sku": [
+    {
+      "sku_name": "标准版",
+      "model": "A1943 / A1945",
+      "images": [
+        "https://site-cdn.huami.com/files/amazfit/cn/sku/zenbuds/1_pro_01.png",
+        "https://site-cdn.huami.com/files/amazfit/cn/sku/zenbuds/1_pro_02.png",
+        "https://site-cdn.huami.com/files/amazfit/cn/sku/zenbuds/1_pro_03.png",
+        "https://site-cdn.huami.com/files/amazfit/cn/sku/zenbuds/1_pro_04.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "入耳式睡眠耳塞（遮噪）",
+        "driver": "楼氏（Knowles）全频动铁发声单元",
+        "bluetooth": "Bluetooth 5.0，BLE",
+        "anc": "不支持主动降噪；物理遮噪 + 助眠音律",
+        "battery": "助眠音律持续播放约8小时；音乐停止后睡眠监测最长可继续至约12小时；充电盒可日间补电",
+        "battery_capacity": "耳塞 10mAh / 充电盒 280mAh",
+        "charging": "USB Type-C 充电盒",
+        "frequency_response": "20Hz–8kHz",
+        "weight": "单耳约2g（含SS号耳塞）/ 充电盒约50g",
+        "health": "睡眠监测（睡眠状态与阶段）、心率辅助睡眠监测",
+        "compatibility": "Android 5.0+ / iOS 10.0+",
+        "extra": "遮噪睡眠耳塞；助眠音律；智能播放（感知入睡后自动暂停）；私人闹钟；加速度传感器；Zepp App"
+      }
+    }
+  ]
+}

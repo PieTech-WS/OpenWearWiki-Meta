@@ -1,0 +1,107 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "model": "Amazfit T-Rex Dual Solar",
+  "name": {
+    "zh_CN": "Amazfit T-Rex Dual Solar",
+    "en_US": "Amazfit T-Rex Dual Solar"
+  },
+  "notice": {
+    "title": "双面太阳能户外手表",
+    "text": "T-Rex Dual Solar 1.32英寸AMOLED 前后双面太阳能充电"
+  },
+  "sku": [
+    {
+      "sku_name": "标准版",
+      "model": "T-Rex Dual Solar",
+      "images": [
+        "../Res/1.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "os": {
+          "ref": "zepp/zeppos_6",
+          "display": [
+            "Zepp OS 6"
+          ]
+        },
+        "display": {
+          "specPreview": [
+            "1.32\" AMOLED",
+            "466×466 PX",
+            "3000 nit"
+          ],
+          "detail": "1.32英寸圆形AMOLED，466×466，353 PPI，峰值亮度最高3000尼特，蓝宝石玻璃"
+        },
+        "battery": {
+          "specPreview": [
+            "约25天典型续航",
+            "双面太阳能充电"
+          ],
+          "detail": "660mAh（额定）；典型使用最长约25天；精准GPS模式最长约41小时；越野跑正常约48小时/重度约33小时；支持前面板与后盖双面太阳能辅助充电"
+        },
+        "waterproof": {
+          "specPreview": [
+            "10ATM"
+          ],
+          "detail": "10ATM防水，支持休闲潜水至50米"
+        },
+        "connectivity": {
+          "specPreview": [
+            "蓝牙 5.2",
+            "Wi-Fi 2.4GHz",
+            "双频GPS"
+          ],
+          "detail": "Bluetooth 5.2/BLE、Wi-Fi 2.4GHz、双频GPS（6大卫星定位系统，圆极化GPS天线）；支持蓝牙通话与内置扬声器"
+        },
+        "health": {
+          "specPreview": [
+            "心率",
+            "血氧",
+            "睡眠",
+            "压力",
+            "体温"
+          ],
+          "detail": "BioTracker 6.0 PPG（5PD+2LED）；心率、血氧、压力、皮肤温度、睡眠、月经周期等"
+        },
+        "sensors": {
+          "specPreview": [
+            "BioTracker 6.0 PPG",
+            "加速度",
+            "陀螺仪",
+            "气压计",
+            "地磁",
+            "环境光",
+            "温度",
+            "电容佩戴"
+          ],
+          "detail": "BioTracker 6.0 PPG（5PD+2LED）、加速度传感器、陀螺仪、地磁传感器、气压高度计、环境光传感器、温度传感器、电容佩戴传感器"
+        },
+        "sports": {
+          "specPreview": [
+            "180+运动模式"
+          ],
+          "detail": "180+运动模式，含徒步、休闲潜水、高尔夫、HYROX 训练；支持25种力量训练动作与8种运动动作智能识别"
+        },
+        "body": {
+          "specPreview": [
+            "5级钛合金表圈",
+            "蓝宝石玻璃"
+          ],
+          "detail": "约69g（不含表带）；4个物理按键；内置白光/红光手电筒"
+        },
+        "screenShape": "圆形",
+        "screenResolution": {
+          "width": 466,
+          "height": 466
+        },
+        "physicalButtons": 4,
+        "compatibility": [
+          "Android 7.0+",
+          "iOS 15.0+"
+        ],
+        "extra": "前后双面太阳能充电（前屏日常采光、后盖玻璃陶瓷背板离线补能，Solar Priority Mode）；离线全彩地图、等高线/滑雪地图、转向导航、LiveShare；太阳能充电不能替代常规有线充电"
+      }
+    }
+  ]
+}

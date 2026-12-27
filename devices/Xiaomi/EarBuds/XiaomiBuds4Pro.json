@@ -1,0 +1,37 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "Xiaomi Buds 4 Pro",
+    "en_US": "Xiaomi Buds 4 Pro"
+  },
+  "sku": [
+    {
+      "sku_name": "Buds 4 Pro",
+      "model": "M2126E1",
+      "images": [
+        "https://i02.appmifile.com/904_operatorx_operatorx_opx/30/11/2023/925c21d5ac010447ff918b61d0d37cbf.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "codename": "L71",
+        "type": "入耳式",
+        "driver": "11mm 双磁超动态平衡动圈",
+        "bluetooth": "Bluetooth 5.3",
+        "anc": "支持 主动降噪 最高 48dB（多档降噪，支持通透模式）",
+        "battery": "单耳 9h / 综合续航 38h；充电 5 分钟可听 3 小时",
+        "battery_capacity": "耳机 53mAh / 充电盒 565mAh",
+        "charging": "Type-C；耳机在盒内约 30 分钟充满；充电 5 分钟可听歌约 3 小时；支持 Qi 无线充电",
+        "codec": "SBC / AAC / LHDC 4.0 / LHDC 5.0",
+        "frequency_response": "20Hz-40kHz",
+        "ip_rating": "IP54（耳机与充电盒）",
+        "weight": "单耳约 5.0g / 含充电盒约 49.5g",
+        "mic": "3 麦克风 + VPU 骨传导语音拾取，AI 通话降噪",
+        "dual_device": "支持 双设备连接",
+        "spatial_audio": "支持 360° 空间音频（六轴陀螺仪头部追踪）",
+        "wireless_charging": "支持 Qi 无线充电",
+        "extra": "LHDC 4.0 / LHDC 5.0、Hi-Res Audio Wireless 认证、深度降噪下续航约 5 小时、透明模式、小米快连、查找耳机、12nm 多核芯片"
+      }
+    }
+  ]
+}

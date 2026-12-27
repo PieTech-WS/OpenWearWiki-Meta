@@ -1,0 +1,144 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "华为儿童手表 5 Pro",
+    "en_US": "华为儿童手表 5 Pro"
+  },
+  "notice": {
+    "title": "产品定位",
+    "text": "华为儿童手表 5 Pro 于 2024 年 5 月首发；2025 年 5 月新增原野绿、仲夏紫两款配色。采用 1.41 英寸 AMOLED 屏、双摄与 IP68 防护，本次按“2025 年更新配色”纳入草稿。"
+  },
+  "actions": [
+    {
+      "title": "华为官网产品页",
+      "description": "查看 华为儿童手表 5 Pro 官方详情。",
+      "href": "https://consumer.huawei.com/cn/wearables/kids-watch-5-pro/"
+    }
+  ],
+  "sku": [
+    {
+      "sku_name": "仲夏紫",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/kids-watch-5-pro/new0507/specs/purple.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "display": {
+          "specPreview": [
+            "1.41 英寸 AMOLED",
+            "320×360"
+          ],
+          "detail": "1.41 英寸 AMOLED 触摸屏，分辨率 320×360。"
+        },
+        "battery": {
+          "specPreview": [
+            "常规使用约 1 天"
+          ],
+          "detail": "官方规格页：常规使用约 1 天；Pogo PIN 有线充电，5V 2A。官方未公布电池容量。"
+        },
+        "sensor": {
+          "specPreview": [
+            "加速度/陀螺仪",
+            "地磁/气压"
+          ],
+          "detail": "配备加速度、陀螺仪、地磁、气压传感器。"
+        },
+        "camera": {
+          "specPreview": [
+            "200 万 + 500 万像素双摄"
+          ],
+          "detail": "配备 200 万像素 + 500 万像素双摄像头（官方规格页未分别标注前后摄）。"
+        },
+        "waterproof": {
+          "specPreview": [
+            "IP68",
+            "2ATM"
+          ],
+          "detail": "满足 GB/T 4208 IP68 与 ISO 22810:2010 2ATM 防护要求，可用于游泳池、海滨等浅水域活动；不适用于潜水、跳水、热水淋浴、温泉、桑拿等。"
+        },
+        "connectivity": {
+          "specPreview": [
+            "蜂窝网络",
+            "WLAN",
+            "蓝牙"
+          ],
+          "detail": "支持 WLAN、蓝牙与蜂窝网络（FDD-LTE/TDD-LTE/WCDMA/GSM 多频段），配备扬声器与麦克风。官方规格页未列 NFC、GNSS，草稿未填。"
+        },
+        "size": {
+          "specPreview": [
+            "51×45.4×13.85mm",
+            "55g（含表带）"
+          ],
+          "detail": "51 × 45.4 × 13.85 mm；约 55 g（含表带）；适用腕围 120–180mm。"
+        },
+        "material": {
+          "specPreview": [
+            "塑胶表壳",
+            "尼龙编织表带"
+          ],
+          "detail": "塑胶表壳；仲夏紫搭配尼龙编织表带。"
+        }
+      }
+    },
+    {
+      "sku_name": "原野绿",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/kids-watch-5-pro/new0507/specs/green.png"
+      ],
+      "specs": {
+        "material": {
+          "specPreview": [
+            "塑胶表壳",
+            "尼龙编织表带"
+          ],
+          "detail": "塑胶表壳；原野绿搭配尼龙编织表带。"
+        }
+      }
+    },
+    {
+      "sku_name": "冰晶蓝",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/kids-watch-5-pro/new0507/specs/blue.png"
+      ],
+      "specs": {
+        "size": {
+          "specPreview": [
+            "51×45.4×13.85mm",
+            "63.7g（含表带）"
+          ],
+          "detail": "51 × 45.4 × 13.85 mm；约 63.7 g（含表带）；适用腕围 115–190mm。"
+        },
+        "material": {
+          "specPreview": [
+            "塑胶表壳",
+            "硅胶表带"
+          ],
+          "detail": "塑胶表壳；冰晶蓝搭配硅胶表带。"
+        }
+      }
+    },
+    {
+      "sku_name": "冰晶粉",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/kids-watch-5-pro/new0507/specs/pink.png"
+      ],
+      "specs": {
+        "size": {
+          "specPreview": [
+            "51×45.4×13.85mm",
+            "63.7g（含表带）"
+          ],
+          "detail": "51 × 45.4 × 13.85 mm；约 63.7 g（含表带）；适用腕围 115–190mm。"
+        },
+        "material": {
+          "specPreview": [
+            "塑胶表壳",
+            "硅胶表带"
+          ],
+          "detail": "塑胶表壳；冰晶粉搭配硅胶表带。"
+        }
+      }
+    }
+  ]
+}

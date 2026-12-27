@@ -1,0 +1,133 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "model": "KTA-B19",
+  "name": {
+    "zh_CN": "HUAWEI WATCH Air",
+    "en_US": "HUAWEI WATCH Air"
+  },
+  "notice": {
+    "title": "产品定位",
+    "text": "2026年11月发布、12月4日开售的超薄智能手表，机身厚度 6.9mm、重约 27g，采用高亮钛合金一体化机身与 1.92 英寸 LTPO 2.0 AMOLED 屏；常规使用续航约 5 天，支持 ECG 心电分析、身体状态准备度与一键微体检。"
+  },
+  "actions": [
+    {
+      "title": "华为官网产品页",
+      "description": "查看 HUAWEI WATCH Air 官方详情。",
+      "href": "https://consumer.huawei.com/cn/wearables/watch-air/"
+    }
+  ],
+  "sku": [
+    {
+      "sku_name": "幻夜黑",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-air/specs/black.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "os": {
+          "specPreview": [
+            "HarmonyOS 7.0"
+          ],
+          "detail": "搭载 HarmonyOS 7.0（华为商城规格页）；兼容 HarmonyOS 2.0 及以上、Android 9.0 及以上、iOS 13.0 及以上设备。"
+        },
+        "size": {
+          "specPreview": [
+            "6.9mm 厚度",
+            "约 27g"
+          ],
+          "detail": "43.1 × 39.2 × 6.9 mm（6.9mm 不含传感器区域），约 27 g（不含表带）。"
+        },
+        "display": {
+          "specPreview": [
+            "1.92 英寸 LTPO 2.0 AMOLED",
+            "480×408",
+            "3500nits"
+          ],
+          "detail": "1.92 英寸 LTPO 2.0 AMOLED 彩色屏幕，分辨率 480×408、PPI 328，峰值亮度 3500nits；官方称屏占比 86%，采用超窄四等边设计与蓝宝石玻璃表镜。"
+        },
+        "battery": {
+          "specPreview": [
+            "常规使用约 5 天",
+            "无线快充"
+          ],
+          "detail": "常规使用场景续航可达 5 天；支持无线充电（HUAWEI WATCH 无线超级快充底座 第二代 USB-C），官方称充电 10 分钟可使用一整天。官方规格页未公布电池容量。"
+        },
+        "material": {
+          "specPreview": [
+            "高亮钛合金一体化机身",
+            "蓝宝石玻璃表镜"
+          ],
+          "detail": "高亮钛合金一体化机身（官方称采用航天级钛合金），蓝宝石玻璃表镜；不同配色分别搭配 EasyCross 氟橡胶表带、米兰尼斯表带或素皮编织复合表带，部分版本附赠易扣氟胶表带。"
+        },
+        "sensor": {
+          "specPreview": [
+            "光学心率/心电/温度",
+            "加速度/陀螺/地磁/气压/环境光"
+          ],
+          "detail": "配备光学心率、心电、温度、气压、环境光、加速度、陀螺、地磁传感器；搭载玄玑感知系统，支持心率、血氧、情绪、睡眠监测及 ECG 心电分析；一键微体检最多 16 项健康指标。"
+        },
+        "waterproof": {
+          "specPreview": [
+            "5ATM",
+            "IP6X",
+            "IP69"
+          ],
+          "detail": "支持 5ATM 防水、IP6X 防尘与 IP69 防护；不支持自由潜水、水肺潜水等活动。"
+        },
+        "positioning": {
+          "specPreview": [
+            "双频六星定位",
+            "向日葵定位系统"
+          ],
+          "detail": "支持 GPS（L1+L5）/GLONASS/北斗（B1I+B1C+B2a）/GALILEO（E1+E5a）/QZSS（L1+L5）/NavIC 双频定位；采用向日葵定位系统与 AI-XDR 定位算法。"
+        },
+        "connectivity": {
+          "specPreview": [
+            "蓝牙 6.0",
+            "星闪",
+            "NFC",
+            "GNSS"
+          ],
+          "detail": "支持蓝牙 6.0（BR+BLE）、星闪、NFC 与双频 GNSS；支持蓝牙通话、通知提醒、腕上支付及近距离星闪查找等。官方规格页未列 WLAN 与 eSIM，草稿未填。"
+        }
+      },
+      "model": "KTA-B19"
+    },
+    {
+      "sku_name": "浮光白",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-air/specs/white.png"
+      ],
+      "model": "KTA-B19"
+    },
+    {
+      "sku_name": "星云杏",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-air/specs/brown.png"
+      ],
+      "model": "KTA-B19"
+    },
+    {
+      "sku_name": "云杉绿",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-air/specs/green.png"
+      ],
+      "model": "KTA-B19"
+    },
+    {
+      "sku_name": "幻影银",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-air/specs/silver.png"
+      ],
+      "model": "KTA-B19"
+    },
+    {
+      "sku_name": "鎏光金",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-air/specs/gold.png"
+      ],
+      "model": "KTA-B19"
+    }
+  ]
+}

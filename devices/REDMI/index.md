@@ -28,3 +28,4 @@
 | [REDMI Buds 6](/ProductWiki/devices/REDMI/EarBuds/Buds/RedmiBuds6) |
 | [REDMI Buds 7S](/ProductWiki/devices/REDMI/EarBuds/Buds/RedmiBuds7S) |
 | [REDMI Buds 8](/ProductWiki/devices/REDMI/EarBuds/Buds/RedmiBuds8) |
+| [REDMI Clip Neo](/ProductWiki/devices/REDMI/EarBuds/Clip/RedmiClipNeo) |

@@ -1,8 +1,9 @@
 # <img src="https://cdn.cnbj1.fds.api.mi-img.com/mi.com-assets/shop/img/logo-mi2.png" style="width: 40px;"></img> Xiaomi/小米
 
 ## Xiaomi Watch
-| [Xiaomi Watch 5](/ProductWiki/devices/Xiaomi/Watch/XiaomiWatch5) |
+| [Xiaomi Watch 6](/ProductWiki/devices/Xiaomi/Watch/XiaomiWatch6) |
 | ----- |
+| [Xiaomi Watch 5](/ProductWiki/devices/Xiaomi/Watch/XiaomiWatch5) |
 | [Xiaomi Watch S5 41mm](/ProductWiki/devices/Xiaomi/Watch/XiaomiWatchS5-41) |
 | [Xiaomi Watch S5 46mm](/ProductWiki/devices/Xiaomi/Watch/XiaomiWatchS5) |
 | [Xiaomi Watch S4 41mm](/ProductWiki/devices/Xiaomi/Watch/XiaomiWatchS4-41) |
@@ -35,3 +36,23 @@
 | [Mi Band 3](/ProductWiki/devices/Xiaomi/Band/MiBand3) |
 | [Mi Band 2](/ProductWiki/devices/Xiaomi/Band/MiBand2) |
 | [Mi Band 1](/ProductWiki/devices/Xiaomi/Band/MiBand1) |
+
+## Xiaomi EarBuds
+| [Xiaomi Air 5](/ProductWiki/devices/Xiaomi/EarBuds/XiaomiAir5) |
+| ----- |
+| [Xiaomi 耳夹式耳机](/ProductWiki/devices/Xiaomi/EarBuds/XiaomiClip) |
+| [Xiaomi Buds 6](/ProductWiki/devices/Xiaomi/EarBuds/XiaomiBuds6) |
+| [Xiaomi 骨传导耳机 2](/ProductWiki/devices/Xiaomi/EarBuds/XiaomiBoneConductionHeadphones2) |
+| [Xiaomi 开放式耳机 Pro](/ProductWiki/devices/Xiaomi/EarBuds/XiaomiOpenWearStereoPro) |
+| [Xiaomi Buds 5 Pro](/ProductWiki/devices/Xiaomi/EarBuds/XiaomiBuds5Pro) |
+| [小米 Air4 SE](/ProductWiki/devices/Xiaomi/EarBuds/XiaomiAir4SE) |
+| [Xiaomi Buds 5](/ProductWiki/devices/Xiaomi/EarBuds/XiaomiBuds5) |
+| [Xiaomi Air3 SE](/ProductWiki/devices/Xiaomi/EarBuds/XiaomiAir3SE) |
+| [Xiaomi 开放式耳机](/ProductWiki/devices/Xiaomi/EarBuds/XiaomiOpenWearStereo) |
+| [Xiaomi 骨传导耳机](/ProductWiki/devices/Xiaomi/EarBuds/XiaomiBoneConductionHeadphones) |
+| [Xiaomi Buds 4](/ProductWiki/devices/Xiaomi/EarBuds/XiaomiBuds4) |
+| [Xiaomi Buds 4 Pro](/ProductWiki/devices/Xiaomi/EarBuds/XiaomiBuds4Pro) |
+
+## Xiaomi Tag
+| [Xiaomi Tag](/ProductWiki/devices/Xiaomi/Xiaomi%20Tag/XiaomiTag) |
+| ----- |

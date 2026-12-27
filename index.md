@@ -7,7 +7,8 @@
  | [REDMI](/ProductWiki/devices/REDMI/) |
  | [Amazfit](/ProductWiki/devices/Amazfit/) |
  | [OPPO](/ProductWiki/devices/OPPO/) |
- | [HUAWEI](/ProductWiki/devices/HUAWEI/)
+ | [HUAWEI](/ProductWiki/devices/HUAWEI/) |
+ | [HONOR](/ProductWiki/devices/HONOR/)
 
 ## Platforms(硬件平台)
 

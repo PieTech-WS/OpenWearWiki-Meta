@@ -1,0 +1,40 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "OPPO Enco Air4i",
+    "en_US": "OPPO Enco Air4i"
+  },
+  "sku": [
+    {
+      "sku_name": "玄岩黑",
+      "model": "ETEK1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20250213/b74d1facd3767a577db685508d2db8fe-223251301.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "入耳式真无线耳机",
+        "driver": "12.4mm 动圈单元",
+        "bluetooth": "Bluetooth 5.4",
+        "anc": "不支持",
+        "battery": "单耳约 12h / 综合续航 54h（音乐、AAC、50%音量）；充电 10 分钟可听 4 小时",
+        "battery_capacity": "充电盒 560mAh",
+        "charging": "USB Type-C；支持闪充，充电 10 分钟听歌 4 小时",
+        "codec": "AAC / SBC",
+        "ip_rating": "IP55",
+        "weight": "单耳约 4.3g（±0.2g）/ 整机约 42.7g（±2g）",
+        "dual_device": "支持 双设备连接",
+        "extra": "54 小时综合续航；约 12 小时单次续航；12.4mm 动圈；自定义 EQ（6 段自定义频段、3 档大师调音）；47ms 低延迟模式；AI 助手；快速配对；触控操作；欢律 App 查看电量、查找耳机、设备双连、个性化主题弹窗"
+      }
+    },
+    {
+      "sku_name": "玉瓷白",
+      "model": "ETEK1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20250213/b74d1facd3767a577db685508d2db8fe-63046739.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    }
+  ]
+}

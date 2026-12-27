@@ -1,8 +1,14 @@
+import earBudsIndex from './EarBuds/index'
+
 export default [
   {
     text: 'OPPO Watch 系列',
     collapsed: true,
     items: [
+      { text: 'OPPO Watch 5', link: '/ProductWiki/devices/OPPO/Watch/oppo_watch_5' },
+      { text: 'OPPO Watch S2', link: '/ProductWiki/devices/OPPO/Watch/oppo_watch_s2' },
+      { text: 'OPPO Watch X3', link: '/ProductWiki/devices/OPPO/Watch/oppo_watch_x3' },
+      { text: 'OPPO Watch X2 Mini', link: '/ProductWiki/devices/OPPO/Watch/oppo_watch_x2_mini' },
       { text: 'OPPO Watch X3 Mini', link: '/ProductWiki/devices/OPPO/Watch/oppo_watch_x3_mini' },
       { text: 'OPPO Watch X2', link: '/ProductWiki/devices/OPPO/Watch/oppo_watch_x2' },
       { text: 'OPPO Watch X', link: '/ProductWiki/devices/OPPO/Watch/oppo_watch_x' },
@@ -25,5 +31,10 @@ export default [
       { text: 'OPPO 手环', link: '/ProductWiki/devices/OPPO/Band/oppo_band' },
       { text: 'O-Band', link: '/ProductWiki/devices/OPPO/Band/oband' }
     ]
+  },
+  {
+    text: 'OPPO Enco 耳机系列',
+    collapsed: true,
+    items: earBudsIndex
   }
 ]

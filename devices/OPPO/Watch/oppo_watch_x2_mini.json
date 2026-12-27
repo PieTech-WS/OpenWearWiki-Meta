@@ -1,0 +1,122 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "model": "OWW242",
+  "name": {
+    "zh_CN": "OPPO Watch X2 Mini",
+    "en_US": "OPPO Watch X2 Mini"
+  },
+  "notice": {
+    "title": "小尺寸全智能手表",
+    "text": "Watch X2 Mini 1.32英寸 骁龙W5 eSIM 约2.5天续航"
+  },
+  "releaseDate": "2025-04",
+  "sku": [
+    {
+      "sku_name": "明日金",
+      "model": "OWW242",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20250323/25f40a477186b15d7ff7fd05b441089b324749666.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "os": {
+          "ref": "oppo/coloros_watch",
+          "display": [
+            "ColorOS Watch"
+          ]
+        },
+        "display": {
+          "specPreview": [
+            "1.32\" AMOLED",
+            "466×466",
+            "352PPI"
+          ],
+          "detail": "1.32英寸AMOLED屏幕 466×466 352PPI 默认最高亮度600尼特 高亮模式1000尼特 2.5D玻璃盖板"
+        },
+        "battery": {
+          "specPreview": [
+            "354mAh",
+            "全智能约2.5天"
+          ],
+          "detail": "354mAh（典型值）/345mAh（额定值） 全智能模式约2.5天（60小时） 重度使用约36小时 轻智能模式最长7天 充电10分钟够用24小时"
+        },
+        "waterproof": {
+          "specPreview": [
+            "5ATM",
+            "IP68"
+          ],
+          "detail": "5ATM防水 IP68防尘防水"
+        },
+        "connectivity": {
+          "specPreview": [
+            "蓝牙5.2",
+            "Wi-Fi",
+            "单频L1定位",
+            "NFC",
+            "eSIM"
+          ],
+          "detail": "蓝牙5.2 WLAN 2.4G/5G（802.11 a/b/g/n） 单频L1定位（北斗/GPS/Galileo/GLONASS/QZSS） NFC eSIM独立通话"
+        },
+        "health": {
+          "specPreview": [
+            "8通道心率",
+            "16通道血氧",
+            "睡眠"
+          ],
+          "detail": "8通道光学心率传感器 16通道光学脉搏血氧传感器 睡眠监测"
+        },
+        "sensors": {
+          "specPreview": [
+            "光学心率",
+            "光学血氧",
+            "气压",
+            "环境光"
+          ],
+          "detail": "光学心率传感器 光学脉搏血氧传感器 加速度传感器 陀螺仪 地磁传感器 环境光传感器 气压传感器"
+        },
+        "sports": {
+          "specPreview": [
+            "多种运动模式",
+            "专业跑步模式"
+          ],
+          "detail": "支持多种运动模式 专业跑步指标（步幅、步频、心率恢复等）"
+        },
+        "body": {
+          "specPreview": [
+            "不锈钢表壳",
+            "43.2mm",
+            "37.8g"
+          ],
+          "detail": "不锈钢表壳 2.5D玻璃 43.2×43.2×11mm（不含心率凸台） 约37.8g（不含表带）/ 约47g（含表带）/ 约59g（明日金真皮表带）"
+        },
+        "esim": {
+          "specPreview": [
+            "支持"
+          ],
+          "detail": "支持独立eSIM"
+        },
+        "healthFeatures": {
+          "detail": "行业首发出行守护：实时定位分享、身体异常同步、一键报警联系亲友；接入满血版DeepSeek"
+        },
+        "ai": {
+          "detail": "接入满血版DeepSeek"
+        },
+        "performance": {
+          "specPreview": [
+            "高通骁龙 W5",
+            "BES2800BP"
+          ],
+          "detail": "高通骁龙W5 + BES2800BP 双芯片"
+        },
+        "deviceSource": [],
+        "screenShape": "圆形",
+        "screenResolution": {
+          "width": 466,
+          "height": 466
+        },
+        "physicalButtons": null
+      }
+    }
+  ]
+}

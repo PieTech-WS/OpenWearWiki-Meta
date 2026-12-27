@@ -43,4 +43,8 @@ export default [
     text: "REDMI Buds 8",
     link: "/ProductWiki/devices/REDMI/EarBuds/Buds/RedmiBuds8",
   },
+  {
+    text: "REDMI Clip Neo",
+    link: "/ProductWiki/devices/REDMI/EarBuds/Clip/RedmiClipNeo",
+  },
 ]

@@ -1,0 +1,61 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "HUAWEI FreeArc 耳挂耳机",
+    "en_US": "HUAWEI FreeArc"
+  },
+  "notice": {
+    "title": "产品定位",
+    "text": "2025年5月发布并开售的华为首款开放式耳挂耳机，采用 140° 三角稳固佩戴设计、17×12mm 高灵敏度动圈与 IP57 防尘抗水，单耳约 8.9g，综合续航约 28 小时。"
+  },
+  "actions": [
+    {
+      "title": "华为官网产品页",
+      "description": "查看 HUAWEI FreeArc 耳挂耳机 官方详情。",
+      "href": "https://consumer.huawei.com/cn/headphones/freearc/"
+    }
+  ],
+  "sku": [
+    {
+      "sku_name": "暖云白",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freearc/specs/white.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "耳挂式（开放式）",
+        "driver": "高灵敏度动圈单元，17×12mm",
+        "bluetooth": "Bluetooth 5.2",
+        "anc": "不支持主动降噪（开放式近耳聆听；支持通话降噪）",
+        "battery": "聆听音乐：单耳 7h / 综合 28h；语音通话：单耳 5h / 综合 20h",
+        "battery_capacity": "单耳 55mAh（最小） / 充电盒 510mAh（最小）",
+        "charging": "USB Type-C 有线（5V2A）；空盒约 60 分钟，充电盒给耳机约 40 分钟；官方规格页未列无线充电，草稿未填",
+        "codec": "SBC / AAC",
+        "frequency_response": "20Hz–20kHz",
+        "ip_rating": "耳机 IP57（充电盒不抗水）",
+        "weight": "单耳约 8.9g / 充电盒约 67g",
+        "mic": "支持通话降噪；嘈杂环境可自动增大媒体音量",
+        "extra": "华为首款开放式耳挂耳机；140° 三角稳固佩戴，不入耳道；镍钛记忆合金 C 形桥 + 液态硅胶；IP57 耳机；快充 10 分钟听歌 3 小时；同声传译（20 种语言与中文互译，需配合适配机型/系统）、按住耳机实时对讲（需适配 Mate 80/X7 系列与畅连 app、特定版本）、多 EQ 音效（含自定义）；无主动降噪。"
+      }
+    },
+    {
+      "sku_name": "苍穹灰",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freearc/specs/grey.png"
+      ]
+    },
+    {
+      "sku_name": "星空黑",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freearc/specs/black.png"
+      ]
+    },
+    {
+      "sku_name": "原野绿",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freearc/specs/green.png"
+      ]
+    }
+  ]
+}

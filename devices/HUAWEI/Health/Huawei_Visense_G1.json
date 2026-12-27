@@ -1,0 +1,93 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "华为维感 G1",
+    "en_US": "华为维感 G1"
+  },
+  "notice": {
+    "title": "产品定位",
+    "text": "2026年11月发布、12月11日正式开售的华为首款动态血糖仪（持续葡萄糖监测系统，CGM）；发射器重约 1.5g，最长佩戴使用 16 天，血糖数据可在华为手表与手机端查看，并获得三类医疗器械注册。"
+  },
+  "actions": [
+    {
+      "title": "华为官网产品页",
+      "description": "查看 华为维感 G1 官方详情。",
+      "href": "https://consumer.huawei.com/cn/wearables/visense-g1/"
+    }
+  ],
+  "sku": [
+    {
+      "sku_name": "白色",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/visense-g1/specs.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": {
+          "specPreview": [
+            "持续葡萄糖监测系统（CGM）",
+            "一次性使用"
+          ],
+          "detail": "医疗器械产品名称：持续葡萄糖监测系统；华为首款动态血糖仪；发射器与助针器采用一体式免组装结构、隐藏针设计，开盖后一贴一压即可佩戴；为一次性使用产品。"
+        },
+        "size": {
+          "specPreview": [
+            "发射器 20.8mm × 2.9mm",
+            "约 1.5g"
+          ],
+          "detail": "发射器尺寸 20.8 mm × 2.9 mm，重约 1.5 g（官方规格页）；产品页另标直径约 2.08 厘米、薄至 2.9 毫米、轻至 1.5 克。"
+        },
+        "sensor": {
+          "specPreview": [
+            "葡萄糖传感器"
+          ],
+          "detail": "葡萄糖传感器；发射器电池容量 21mAh。"
+        },
+        "battery": {
+          "specPreview": [
+            "21mAh",
+            "最长使用 16 天"
+          ],
+          "detail": "发射器电池 21mAh；产品最长使用 16 天，到期后自动失效无法继续使用；未拆封密封状态下货架期 12 个月。"
+        },
+        "connectivity": {
+          "specPreview": [
+            "蓝牙 BLE 5.3"
+          ],
+          "detail": "2.4GHz BLE 5.3；官方建议发射器与智能移动终端保持无遮挡连接，距离不超过 10 米。需配合华为运动健康/创新研究 app 等使用。"
+        },
+        "compatibility": {
+          "specPreview": [
+            "HarmonyOS 6.1 及以上",
+            "Android 9.0 及以上",
+            "iOS 13.0 及以上"
+          ],
+          "detail": "匹配系统：HarmonyOS 6.1 及以上；HarmonyOS 3.0 及以上且 4.3 及以下；Android 9.0 及以上；iOS 13.0 及以上。"
+        },
+        "waterproof": {
+          "specPreview": [
+            "发射器 IP28"
+          ],
+          "detail": "发射器满足 GB/T 4208 IP28；可在水深不超过 1.5 米、浸水不超过 30 分钟的清水条件下防护；经常洗澡、游泳、运动出汗者建议佩戴医用胶布加固；不适用于温泉、桑拿、自由潜水或水肺潜水。"
+        },
+        "measurement": {
+          "specPreview": [
+            "MARD 7.06%",
+            "初始化 30 分钟",
+            "每 1 分钟出值"
+          ],
+          "detail": "血糖监测 MARD（平均绝对相对差）值 7.06%；佩戴完成 30 分钟初始化后出值，出值间隔 1 分钟；连续监测最长 16 天；动态血糖报告在最早 10 天数据后可输出（官方称报告解读由平安好医生提供，自开始佩戴之日起 31 天内使用）。"
+        },
+        "extra": {
+          "specPreview": [
+            "三类医疗器械注册",
+            "手机/手表查看血糖",
+            "血糖异常提醒"
+          ],
+          "detail": "支持手机与华为手表查看实时血糖、血糖曲线、血糖统计；支持高血糖/低血糖/紧急低血糖异常提醒、家庭空间远程守护、控糖食谱、餐后血糖分析、高血糖事件评估等。官方警示：尚未评估孕妇、透析患者及 18 岁以下人群；具体适应证、禁忌证与使用说明以产品说明书及官方页面为准；健康数据与提醒不作为调整治疗方案的依据。"
+        }
+      }
+    }
+  ]
+}

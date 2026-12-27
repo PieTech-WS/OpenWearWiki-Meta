@@ -1,0 +1,58 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "OPPO Enco Clip2",
+    "en_US": "OPPO Enco Clip2"
+  },
+  "sku": [
+    {
+      "sku_name": "高光金",
+      "model": "ETEN1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260325/8e6b0346fe399407f4a87ca8824aec5e-986488832.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "耳夹式开放式耳机",
+        "driver": "11mm + 9mm 同轴双动圈，双 DAC 独立驱动",
+        "bluetooth": "Bluetooth 6.1",
+        "anc": "不支持",
+        "battery": "单耳 9.5h / 综合续航 40h；充电 10 分钟可听 4 小时",
+        "battery_capacity": "耳机 58mAh / 充电盒 530mAh",
+        "charging": "USB Type-C；耳机约 60 分钟充满，耳机+充电盒约 80 分钟充满",
+        "codec": "LHDC 5.0 / AAC / SBC",
+        "frequency_response": "20Hz-40kHz",
+        "ip_rating": "IP55（仅耳机）",
+        "weight": "单耳约 5.2g（±0.3g）/ 整机约 46.3g（±2g），充电盒约 35.9g（±2g）",
+        "mic": "三麦 AI 通话降噪（2 硅麦克风 + 1 VPU 麦克风）",
+        "dual_device": "支持 设备双连",
+        "spatial_audio": "支持 耳机端全场景空间音效（不支持头部追踪）",
+        "charging_case": "USB Type-C 充电",
+        "extra": "北欧丹拿联合调音；行业首发 6nm 芯片；超薄自适应钛片；佩戴方式为耳夹式；苹果语音指令（切歌、接挂电话、音量调节、播放暂停）；触控与滑动调节音量；支持 OPPO 欢律 App"
+      }
+    },
+    {
+      "sku_name": "深空灰",
+      "model": "ETEN1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260325/acf0c10d4836b0fba5bd5a3cd2d6b3e4-494352397.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    },
+    {
+      "sku_name": "晨雾白",
+      "model": "ETEN1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260809/3ce6b5c5011a8bef4511f0b5456ee8ca118448033.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    },
+    {
+      "sku_name": "粉黛海",
+      "model": "ETEN1",
+      "images": ["https://msecfs.opposhop.cn/commons-media-picture/GOODS/20261103/1ca041004d1fa105465cf08449c4d6301849968065.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"],
+      "setAsNormalSKU": false
+    }
+  ]
+}

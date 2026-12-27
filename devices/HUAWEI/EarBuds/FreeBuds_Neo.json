@@ -1,0 +1,63 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "HUAWEI FreeBuds Neo",
+    "en_US": "HUAWEI FreeBuds Neo"
+  },
+  "notice": {
+    "title": "产品定位",
+    "text": "2026年9月29日开售的入耳式无线耳机，配备 11mm 多孔均衡驱动动圈，支持全场景智感降噪、2.3Mbps 无损传输与独立空间音频，提供四款配色。"
+  },
+  "actions": [
+    {
+      "title": "华为官网产品页",
+      "description": "查看 HUAWEI FreeBuds Neo 官方详情。",
+      "href": "https://consumer.huawei.com/cn/headphones/freebuds-neo/"
+    }
+  ],
+  "sku": [
+    {
+      "sku_name": "星河银",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds-neo/specs/silver.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "入耳式",
+        "driver": "11mm 多孔均衡驱动动圈单元",
+        "bluetooth": "Bluetooth 6.0",
+        "anc": "支持 主动降噪/全场景智感降噪（智慧动态降噪）、通话降噪、透传、透传人声、AI 免摘对话、多 EQ；官方称全频段平均降噪深度最高 30dB",
+        "battery": "聆听音乐-标清：降噪关 10h / 40h，降噪开 6.5h / 24h；聆听音乐-高清：降噪关 9h / 33h，降噪开 6h / 22h",
+        "battery_capacity": "单耳 60mAh（最小） / 充电盒 460mAh（最小）",
+        "charging": "USB Type-C 有线；空盒约 70 分钟，充电盒给耳机约 45 分钟；官方规格页未列无线充电，草稿未填",
+        "codec": "SBC / AAC / L2HC 4.0 / LDAC / CVSD / mSBC / LC3",
+        "frequency_response": "10Hz–48kHz",
+        "ip_rating": "耳机 IP55（充电盒不支持防尘抗水）",
+        "weight": "单耳约 4.8g / 充电盒约 31.4g",
+        "mic": "四麦克风通话降噪（官方对比页）",
+        "dual_device": "支持 蓝牙双设备连接；适配 HarmonyOS 3.0 及以上华为设备支持多设备连接",
+        "spatial_audio": "支持 高清空间音频、头部跟踪与独立空间音频",
+        "extra": "2.3Mbps 无损传输、L2HC 4.0、LDAC、LC3、全场景智感降噪、AI 免摘对话、多 EQ、AI 语音助手、面对面翻译/同声传译（部分功能需配合 HarmonyOS 设备）、听力保护（耳内/环境音量监测）、IP55。"
+      }
+    },
+    {
+      "sku_name": "星云粉",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds-neo/specs/pink.png"
+      ]
+    },
+    {
+      "sku_name": "星空黑",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds-neo/specs/black.png"
+      ]
+    },
+    {
+      "sku_name": "零度白",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds-neo/specs/white.png"
+      ]
+    }
+  ]
+}

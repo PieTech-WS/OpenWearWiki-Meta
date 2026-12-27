@@ -8,7 +8,7 @@
   "sku": [
     {
       "sku_name": "Buds 8 活力版",
-      "model": "M2603E1",
+      "model": "M2537E1",
       "images": [
         "resource/redmi_buds8_active雅黑.png",
         "resource/redmi_buds8_active奶白.png",
@@ -21,15 +21,78 @@
         "driver": "14.2mm 镀钛动圈",
         "bluetooth": "Bluetooth 5.4",
         "anc": "不支持",
-        "battery": "综合续航 37h",
+        "battery": "单耳 7h / 综合续航 37h",
+        "battery_capacity": "耳机 37mAh / 充电盒 475mAh",
+        "charging": "Type-C；约 150 分钟充满；充电 10 分钟可听歌 2 小时",
         "codec": "SBC / AAC",
-        "call_noise_cancellation": "双麦 AI 通话降噪",
-        "ip_rating": "IP54"
+        "frequency_response": "20Hz-20kHz",
+        "ip_rating": "IP54",
+        "weight": "单耳约 3.8g / 整机约 35.6g",
+        "mic": "双麦 AI 通话降噪，6m/s 抗风噪",
+        "dual_device": "支持",
+        "charging_case": "不支持无线充电",
+        "extra": "5 档 EQ + 自定义 EQ；手机端空间音频不支持；佩戴检测不支持；触控；智能查找、设备融合中心、音频流转、弹窗快连；小米澎湃智联"
+      }
+    },
+    {
+      "sku_name": "Buds 8 青春版",
+      "model": "M2539E1",
+      "images": [
+        "resource/redmi_buds8_youth迷雾黑.png",
+        "resource/redmi_buds8_youth云棉白.png",
+        "resource/redmi_buds8_youth海浪蓝.png"
+      ],
+      "setAsNormalSKU": false,
+      "specs": {
+        "codename": "redmi.buds.8.lite",
+        "type": "入耳式",
+        "driver": "12.4mm 镀钛动圈",
+        "bluetooth": "Bluetooth 5.4",
+        "anc": "支持 主动降噪 42dB（混合降噪，支持单耳降噪）",
+        "battery": "单耳 8h / 综合续航 36h（降噪关）；降噪开 5.5h / 28h",
+        "battery_capacity": "耳机 45mAh / 充电盒 475mAh",
+        "charging": "Type-C；约 120 分钟充满；充电 10 分钟可听歌 2 小时",
+        "codec": "SBC / AAC",
+        "frequency_response": "20Hz-20kHz",
+        "ip_rating": "IP54",
+        "weight": "单耳约 4.5g / 整机约 45.3g（充电盒约 35.2g）",
+        "mic": "双麦 AI 通话降噪，6m/s 抗风噪",
+        "dual_device": "支持",
+        "charging_case": "不支持无线充电",
+        "extra": "5 档 EQ + 自定义 EQ；手机端空间音频（非小米手机不支持）；Google Fast Pair；双设备自动通话切换；在线查找；音频流转；通知播报；无佩戴检测"
+      }
+    },
+    {
+      "sku_name": "Buds 8S",
+      "model": "M2545E1",
+      "images": [
+        "resource/01665B828A923064A7575E7B4B3DBAB3.png",
+        "resource/FD7CC23167EC8FCAE770558E24C9D17D.png",
+        "resource/EEA1BCB798B261918F38EEFBB86E40E5.png"
+      ],
+      "setAsNormalSKU": false,
+      "specs": {
+        "codename": "redmi.buds.8s",
+        "type": "半入耳式",
+        "driver": "11mm 高性能动圈（大磁路、多层复合振膜、高强度球顶）",
+        "bluetooth": "Bluetooth 5.4",
+        "anc": "支持 主动降噪（深度/均衡两档，耳道自适应，支持单耳降噪）",
+        "battery": "降噪关 单耳 7.5h / 综合 40h；降噪开 单耳 4h / 综合 22h",
+        "battery_capacity": "耳机 37mAh / 充电盒 475mAh",
+        "charging": "Type-C；充电 10 分钟可听歌 2 小时；包装不含充电线",
+        "codec": "SBC / AAC / LHDC",
+        "frequency_response": "20Hz-40kHz",
+        "ip_rating": "IP54",
+        "weight": "单耳约 4.2g / 整机约 35.7g（±0.1g）",
+        "mic": "3 麦克风 AI 通话降噪，12m/s 抗风噪",
+        "dual_device": "支持",
+        "charging_case": "立式充电盒",
+        "extra": "LHDC 5.0、96kHz/24bit 无损传输、Hi-Res Audio Wireless 金标认证、5 档预置 EQ + 10 段自定义 EQ、耳道自适应降噪、单耳降噪、智能查找、一键拍照、通知播报、一键唤醒超级小爱、音频流转、音频共享、小米澎湃智联"
       }
     },
     {
       "sku_name": "Buds 8 标准版",
-      "model": "M2601E1",
+      "model": "M2544E1",
       "images": [
         "resource/redmi_buds8脂白.png",
         "resource/redmi_buds8暮黑.png",
@@ -37,22 +100,27 @@
       ],
       "setAsNormalSKU": true,
       "specs": {
-        "codename": "redmi.buds.v8",
+        "codename": "redmi.buds.8",
         "type": "入耳式",
         "driver": "11mm 高性能动圈",
         "bluetooth": "Bluetooth 5.4",
-        "anc": "支持 主动降噪 50dB 4kHz 宽频",
-        "battery": "综合续航 36h",
-        "codec": "SBC / AAC",
-        "call_noise_cancellation": "三麦 AI 通话降噪",
-        "dual_device": "支持 双设备连接",
-        "charging_case": "立式充电盒 云隙光灯效 2.0",
-        "ip_rating": "IP54"
+        "anc": "支持 主动降噪 最高 50dB / 4kHz 宽频（平均深度 24.9dB，3 档自适应）",
+        "battery": "降噪关 单耳 11h / 综合 44h；降噪开 单耳 6.5h / 综合 28h",
+        "battery_capacity": "耳机 54mAh / 充电盒 475mAh",
+        "charging": "Type-C；约 120 分钟充满；充电 10 分钟可听歌 4 小时",
+        "codec": "SBC / AAC / LHDC",
+        "frequency_response": "20Hz-40kHz",
+        "ip_rating": "IP54",
+        "weight": "单耳约 5.0g / 整机约 44.5g",
+        "mic": "三麦 AI 通话降噪（小米自研），12m/s 抗风噪",
+        "dual_device": "支持",
+        "charging_case": "立式盒型，电量指示灯条 2.0；不支持无线充电",
+        "extra": "3 档通透模式；5 档 EQ + 自定义 EQ；Sound ID；手机端空间音频；佩戴检测；音频共享；Google Fast Pair；智能查找（声音查找）；LHDC、Hi-Res Audio Wireless；触控"
       }
     },
     {
       "sku_name": "Buds 8 Pro",
-      "model": "M2602E1",
+      "model": "M2535E1",
       "images": [
         "resource/redmi_buds8pro冰釉白.png",
         "resource/redmi_buds8pro玄悟黑.png",
@@ -62,41 +130,23 @@
       "specs": {
         "codename": "redmi.buds.8.pro",
         "type": "入耳式",
-        "driver": "圈瓷同轴三单元",
+        "driver": "圈瓷同轴三单元：11mm 镀钛动圈 + 双 6.7mm 压电陶瓷（双 DAC 独立驱动）",
         "bluetooth": "Bluetooth 5.4",
-        "anc": "支持 智能无级降噪 55dB",
-        "battery": "综合续航 38h",
-        "codec": "SBC / AAC / LDAC",
-        "dual_device": "支持 双设备连接",
-        "ip_rating": "IP54"
-      }
-    },
-    {
-       "sku_name": "Buds 8S",
-       "model": "M2535E1",
-       "images": [
-        "resource/01665B828A923064A7575E7B4B3DBAB3.png",
-        "resource/FD7CC23167EC8FCAE770558E24C9D17D.png",
-        "resource/EEA1BCB798B261918F38EEFBB86E40E5.png"
-     ],
-        "setAsNormalSKU": false,
-        "specs": {
-        "codename": "redmi.buds.8s",
-        "type": "入耳式",
-        "driver": "圈瓷同轴三单元（11mm镀钛动圈 + 双6.7mm压电陶瓷）双DAC驱动",
-        "bluetooth": "Bluetooth 5.4",
-        "anc": "小米深空降噪3.0 55dB/5kHz宽频主动降噪 平均28dB",
-        "battery": "降噪关 8.5h/35h 降噪开 4.5h/16h",
+        "anc": "支持 无级主动降噪：55dB 降噪深度、5kHz 超宽频，平均降噪深度 28dB",
+        "battery": "单耳最长 8.5h / 综合续航最长 35h（降噪关）；降噪开 4.5h / 16h",
         "battery_capacity": "耳机 54mAh / 充电盒 480mAh",
-        "codec": "SBC / AAC / LC3 / LHDC 5.0 / MIHC",
-        "dual_device": "支持 双设备连接",
-        "ip_rating": "IP54",
-        "weight": "单耳 5.3g / 整机 47g",
+        "charging": "Type-C；约 120 分钟充满；充电 5 分钟可听歌 2 小时；不支持无线充电",
+        "codec": "SBC / AAC / LHDC 5.0 / MIHC / LC3",
         "frequency_response": "20Hz-40kHz",
-        "mic": "3麦克风阵列 AI通话降噪 抗风噪12m/s",
-        "charging": "Type-C 快充5分钟使用2小时",
-        "extra": "Dolby Audio / 独立空间音频 / 六轴陀螺仪 / 智能查找 / 3档通透模式 / 滑动调节音量"
-  }
-}
+        "ip_rating": "IP54",
+        "weight": "单耳约 5.3g / 整机约 46.9g（充电盒约 36.3g）",
+        "mic": "三麦 AI 通话降噪，12m/s 抗风噪",
+        "dual_device": "支持",
+        "spatial_audio": "支持 独立空间音频（六轴陀螺仪头部追踪）",
+        "charging_case": "圆润充电盒，电量灯带；不支持无线充电",
+        "wireless_charging": "不支持",
+        "extra": "独立空间音频 + 动态头部追踪；Dolby Audio；Hi-Res Audio Wireless；5 档 EQ；佩戴检测；Google Fast Pair；音频共享；智能查找；通知播报；全民 K 歌耳返；听力健康；触控滑动调节音量"
+      }
+    }
   ]
 }

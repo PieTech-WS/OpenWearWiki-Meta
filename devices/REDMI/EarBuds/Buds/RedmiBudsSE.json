@@ -2,13 +2,13 @@
   "SchemaVersion": 1,
   "Type": "product_wiki",
   "name": {
-    "zh_CN": "Redmi Buds SE",
-    "en_US": "Redmi Buds SE"
+    "zh_CN": "REDMI Buds SE",
+    "en_US": "REDMI Buds SE"
   },
   "sku": [
     {
       "sku_name": "Buds SE 标准版",
-      "model": "M2226E1",
+      "model": "M2411E1",
       "images": [
         "resource/redmi_buds_se云水蓝.png",
         "resource/redmi_buds_se子夜黑.png",
@@ -20,13 +20,19 @@
       "specs": {
         "codename": "redmi.buds.se",
         "type": "入耳式",
-        "driver": "动圈",
-        "bluetooth": "Bluetooth 5.3",
+        "driver": "10mm 全铜动圈 + 钕磁铁单元",
+        "bluetooth": "Bluetooth 5.2",
         "anc": "不支持",
-        "battery": "综合续航 20h",
-        "codec": "SBC / AAC",
-        "charging": "Type-C",
-        "ip_rating": "IPX4"
+        "battery": "单耳 7.5h / 综合 36h",
+        "codec": "SBC",
+        "frequency_response": "20Hz-20kHz",
+        "ip_rating": "IPX4",
+        "weight": "单耳 3.6g / 整机约 40g（充电盒约 32.8g）",
+        "mic": "AI 通话降噪，最高 4m/s 抗风噪",
+        "charging": "Type-C；约 60 分钟充满；充电 10 分钟可听歌 3 小时",
+        "dual_device": "不支持",
+        "charging_case": "鹅卵石造型，不支持无线充电",
+        "extra": "5 档 EQ；触控；无空间音频；无佩戴检测；不支持双设备"
       }
     }
   ]

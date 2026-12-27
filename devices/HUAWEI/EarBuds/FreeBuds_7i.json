@@ -1,0 +1,57 @@
+{
+  "SchemeVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "HUAWEI FreeBuds 7i",
+    "en_US": "HUAWEI FreeBuds 7i"
+  },
+  "notice": {
+    "title": "产品定位",
+    "text": "2025年9月发布的入耳式无线耳机，主打智慧动态降噪 4.0、高清空间音频与鸿蒙智慧助手；配备 11mm 四磁体动圈单元，综合续航最长约 35 小时（降噪关）。"
+  },
+  "actions": [
+    {
+      "title": "华为官网产品页",
+      "description": "查看 HUAWEI FreeBuds 7i 官方详情。",
+      "href": "https://consumer.huawei.com/cn/headphones/freebuds7i/"
+    }
+  ],
+  "sku": [
+    {
+      "sku_name": "樱语粉",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds7i/list/pink.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "入耳式",
+        "driver": "11mm 四磁体动圈单元",
+        "bluetooth": "Bluetooth 5.4",
+        "anc": "支持 智慧动态降噪 4.0（全频段平均降噪深度 28dB）、透传、人声透传、通话降噪、动态 EQ",
+        "battery": "降噪关 单耳 8h / 综合 35h；降噪开 单耳 5h / 综合 20h",
+        "battery_capacity": "单耳 55.5mAh（最小） / 充电盒 510mAh（最小）",
+        "charging": "USB Type-C 有线；空盒约 60 分钟，充电盒给耳机约 40 分钟；官方规格页未列无线充电，草稿未填",
+        "codec": "SBC / AAC / L2HC 2.0 / LDAC",
+        "frequency_response": "20Hz–40kHz",
+        "ip_rating": "耳机 IP54（充电盒不防水）",
+        "weight": "单耳约 5.4g / 充电盒约 36.5g",
+        "mic": "支持通话降噪（官方未列麦克风数量）",
+        "dual_device": "支持 双设备连接；适配 HarmonyOS 3.0 及以上华为设备支持多设备连接",
+        "spatial_audio": "支持 高清空间音频、头部跟踪空间音频、独立空间音频",
+        "extra": "智慧动态降噪 4.0（全频段平均降噪深度 28dB）、高清空间音频/头部跟踪空间音频、独立空间音频计算、鸿蒙智慧助手、动态 EQ、触控操作、IP54；支持 L2HC 2.0 与 LDAC。"
+      }
+    },
+    {
+      "sku_name": "贝母白",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds7i/list/white.png"
+      ]
+    },
+    {
+      "sku_name": "深空灰",
+      "images": [
+        "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/headphones/freebuds7i/list/grey.png"
+      ]
+    }
+  ]
+}

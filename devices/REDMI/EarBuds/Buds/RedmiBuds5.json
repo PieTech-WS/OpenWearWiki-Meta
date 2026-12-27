@@ -8,7 +8,7 @@
   "sku": [
     {
       "sku_name": "Buds 5 标准版",
-      "model": "M2320E1",
+      "model": "M2316E1",
       "images": [
         "../resource/redmi_buds5子夜黑.png",
         "../resource/redmi_buds5晴雪白.png",
@@ -28,7 +28,7 @@
     },
     {
       "sku_name": "Buds 5 Pro",
-      "model": "M2321E1",
+      "model": "M2317E1",
       "images": [
         "../resource/redmi_buds5pro晴雪白.png",
         "../resource/redmi_buds5pro冰瓷蓝.png",
@@ -48,8 +48,10 @@
     },
     {
       "sku_name": "Buds 5 Pro 电竞版",
-      "model": "M2321E1",
-      "images": "../resource/redmi_buds5pro_esport电竞版.png",
+      "model": "M2318E1",
+      "images": [
+        "../resource/redmi_buds5pro_esport电竞版.png"
+      ],
       "setAsNormalSKU": false,
       "specs": {
         "codename": "redmi.buds.5.pro.esport",
@@ -64,20 +66,20 @@
       }
     },
     {
-      "sku_name": "Buds 5 Pro AAPE 潮流限定版",
-      "model": "M2321E1",
+      "sku_name": "Buds 5 AAPE 潮流限定版",
+      "model": "M2316E1",
       "images": [
       "resource/redmi_buds5pro_aapeAAPE限定版.png"
       ],
       "setAsNormalSKU": false,
       "specs": {
-        "codename": "redmi.buds.5.pro.aape",
+        "codename": "redmi.buds.5.aape",
         "type": "入耳式",
-        "driver": "11mm 镀钛低音 + 10mm 压电陶瓷高音 双单元",
+        "driver": "12.4mm 动圈",
         "bluetooth": "Bluetooth 5.3",
-        "anc": "支持 主动降噪 52dB",
-        "battery": "单耳 6h / 综合续航 38h",
-        "codec": "SBC / AAC / LHDC 5.0",
+        "anc": "支持 主动降噪 46dB",
+        "battery": "单耳 10h / 综合续航 40h",
+        "codec": "SBC / AAC / LHDC",
         "ip_rating": "IP54"
       }
     }

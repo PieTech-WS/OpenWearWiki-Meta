@@ -1,0 +1,32 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "Amazfit PowerBuds Pro",
+    "en_US": "Amazfit PowerBuds Pro"
+  },
+  "sku": [
+    {
+      "sku_name": "标准版",
+      "model": "A2030 / A2031",
+      "images": [
+        "https://site-cdn.huami.com/files/amazfit/cn/powerbuds-pro/1.png"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "入耳式（真无线）",
+        "bluetooth": "Bluetooth 5.0，BLE",
+        "anc": "支持，最高40dB全场景主动降噪；支持侧听模式与关闭降噪",
+        "battery": "降噪关：单次约9小时 / 综合约30小时；降噪开：单次约5.8小时 / 综合约19小时；降噪开通话约3.5小时",
+        "battery_capacity": "耳机 68mAh × 2 / 充电盒 510mAh",
+        "charging": "USB-C；约2.5小时充满",
+        "ip_rating": "IP55（耳机，不含充电盒）",
+        "weight": "单耳约6.7g / 充电盒约42g",
+        "mic": "三麦通话降噪（AI 通话降噪）",
+        "health": "运动心率监测（需佩戴右耳）；颈椎保护；听力健康",
+        "compatibility": "Android 5.0+ / iOS 10.0+",
+        "extra": "压感按键；跑步识别；节拍增强；音乐均衡器；心率过高提醒/播报；运动心率数据可分享至 Zepp 等 App；Zepp App"
+      }
+    }
+  ]
+}

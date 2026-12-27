@@ -1,0 +1,41 @@
+{
+  "SchemaVersion": 1,
+  "Type": "product_wiki",
+  "name": {
+    "zh_CN": "OPPO Enco Air4s",
+    "en_US": "OPPO Enco Air4s"
+  },
+  "sku": [
+    {
+      "sku_name": "海蓝",
+      "model": "ETEJ1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20261013/2f60455b33e9fc3d89002b924e32496d-134299710.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": true,
+      "specs": {
+        "type": "入耳式真无线降噪耳机",
+        "driver": "12.4mm 超大动圈单元",
+        "bluetooth": "Bluetooth 5.4",
+        "anc": "支持 32dB 主动降噪；通透模式",
+        "battery": "关闭降噪单耳 12h；开启降噪/通透单耳 8h；综合续航 43h；充电 10 分钟可听 4 小时",
+        "battery_capacity": "充电盒 440mAh",
+        "charging": "USB Type-C；支持闪充，充电 10 分钟可听 4 小时",
+        "ip_rating": "IP55",
+        "weight": "单耳约 4.2g（±0.3g）/ 整机约 46.2g（±2g）",
+        "mic": "双麦 AI 通话降噪",
+        "dual_device": "支持 双设备连接",
+        "spatial_audio": "支持 OPPO 自研空间音效",
+        "extra": "32dB 主动降噪；通透模式；三种大师调音；OPPO 金耳朵团队调校；自定义触控；欢律 App（查找耳机、自定义操控、游戏模式）；德国莱茵电池认证 1000 次循环"
+      }
+    },
+    {
+      "sku_name": "岩黑",
+      "model": "ETEJ1",
+      "images": [
+        "https://msecfs.opposhop.cn/commons-media-picture/GOODS/20261013/d2b259aa86f970ad4d94e6782e509089-1302956435.png?_w_=1440&_h_=1440&x-oss-process=image%2Fresize%2Cm_mfit%2Climit_1%2Cw_1440%2Ch_1440%2Fformat%2Cwebp"
+      ],
+      "setAsNormalSKU": false
+    }
+  ]
+}
