@@ -14,7 +14,7 @@
     {
       "sku_name": "标准版",
       "model": "M2412W1",
-      "images": ["https://msecfs.opposhop.cn/commons-media-picture/GOODS/20260309/a50a675c21dd437b4436159ee1d5d120-1634119678.png"],
+      "images": ["../resource/4.png"],
       "setAsNormalSKU": true,
       "specs": {
         "os": {
